@@ -8,7 +8,7 @@
 
 Ташкент, Узбекистан · USAT — University of Science and Advanced Technology
 
-[Сайт студии](https://vevivo.cc.cd) · [Написать в Telegram](https://t.me/vevivo_studio) · [Проекты](https://github.com/popa-vevivo?tab=repositories)
+[Сайт студии](https://vevivo.cc.cd) · [Написать в Telegram](https://t.me/vevivo_studio) · [Написать в vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo) · [Проекты](https://github.com/popa-vevivo?tab=repositories)
 
 </div>
 
@@ -46,4 +46,4 @@
 
 Развиваю **Vevivo Studio** и открыт к обсуждению небольших веб-проектов: лендингов, сайтов для специалистов и доработок существующих интерфейсов.
 
-**[vevivo.cc.cd](https://vevivo.cc.cd)** · **[Telegram @vevivo_studio](https://t.me/vevivo_studio)**
+**[vevivo.cc.cd](https://vevivo.cc.cd)** · **[Telegram @vevivo_studio](https://t.me/vevivo_studio)** · **[vevivo @vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo)**
