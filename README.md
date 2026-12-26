@@ -23,7 +23,7 @@
 | Проект | Что внутри | Технологии |
 | --- | --- | --- |
 | **[Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio)** | Сайт студии с калькулятором, заявками и кабинетом клиента. Для сайта и Telegram разработаны два ИИ-агента. [Открыть сайт](https://vevivo.cc.cd) | JavaScript, Cloudflare Workers, D1, R2, Telegram Bot API |
-| **[Vevivo Studio Agents](https://github.com/popa-vevivo/IA-agents)** | Подборки открытых заказов и помощник по брифу со сметой. Локальная демонстрация и тесты. | JavaScript, Node.js, Telegram Bot API |
+| **[Vevivo Studio Agents](https://github.com/popa-vevivo/vevivo-studio-agents)** | Подборки открытых заказов и помощник по брифу со сметой. Локальная демонстрация и тесты. | JavaScript, Node.js, Telegram Bot API |
 | **[FinanceFlow](https://github.com/popa-vevivo/FinanceFlow)** | Настольный учёт доходов и расходов с категориями, месячным балансом и графиками | Python, CustomTkinter, SQLite, Matplotlib |
 | **[School System](https://github.com/popa-vevivo/School-System)** | Учебная школьная система с расписанием, учениками, преподавателями, оценками и экспортом | Python, Tkinter, JSON, CSV |
 | **[LibrarySRM](https://github.com/popa-vevivo/LibrarySRM)** | Учебный учёт библиотечных книг, выдач, возвратов и сроков | Python, Tkinter |
@@ -35,7 +35,7 @@
 - **Поиск заказов.** Поиск по расписанию ChatGPT, проверка оригинальных публикаций, черновики откликов и подборка в Telegram.
 - **Работа с клиентом.** Помощник определяет формат сайта с помощью локального классификатора, уточняет требования и готовит ТЗ и предварительную смету. Диалог доступен на сайте и в Telegram без внешнего платного API.
 
-[Репозиторий агентов и демонстрация](https://github.com/popa-vevivo/IA-agents) · [Интеграция в Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio#ии-агенты-студии)
+[Репозиторий агентов и демонстрация](https://github.com/popa-vevivo/vevivo-studio-agents) · [Интеграция в Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio#ии-агенты-студии)
 
 ## Сейчас в работе
 
