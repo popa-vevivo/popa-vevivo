@@ -22,17 +22,17 @@
 
 | Проект | Что внутри | Технологии |
 | --- | --- | --- |
-| **[Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio)** | Сайт студии с калькулятором, заявками и кабинетом клиента. Для сайта и Telegram разработаны два ИИ-агента. [Открыть сайт](https://vevivo.cc.cd) | JavaScript, Cloudflare Workers, D1, R2, OpenAI Responses API, Telegram Bot API |
+| **[Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio)** | Сайт студии с калькулятором, заявками и кабинетом клиента. Для сайта и Telegram разработаны два ИИ-агента. [Открыть сайт](https://vevivo.cc.cd) | JavaScript, Cloudflare Workers, D1, R2, Telegram Bot API |
 | **[FinanceFlow](https://github.com/popa-vevivo/FinanceFlow)** | Настольный учёт доходов и расходов с категориями, месячным балансом и графиками | Python, CustomTkinter, SQLite, Matplotlib |
 | **[School System](https://github.com/popa-vevivo/School-System)** | Учебная школьная система с расписанием, учениками, преподавателями, оценками и экспортом | Python, Tkinter, JSON, CSV |
 | **[LibrarySRM](https://github.com/popa-vevivo/LibrarySRM)** | Учебный учёт библиотечных книг, выдач, возвратов и сроков | Python, Tkinter |
 | **[SuperMarketSRM](https://github.com/popa-vevivo/SuperMarketSRM)** | Консольный каталог товаров, складские остатки, продажи, штрихкоды и чеки | Python, JSON, python-barcode, Pillow |
 | **[КОКОС](https://github.com/popa-vevivo/COCONUT-WEBSITE)** | Концепт лендинга вымышленного оператора с тарифами и анимациями | HTML, CSS, JavaScript |
 
-## Кейс · ИИ-агенты Vevivo Studio
+## Кейс · Агенты Vevivo Studio
 
-- **Поиск заказов.** Агент сам ищет открытые заявки на разработку сайтов, проверяет ссылки на публикации, убирает дубли и готовит черновики откликов.
-- **Работа с клиентом.** Агент уточняет требования и готовит ТЗ и предварительную смету по ценам студии. Клиент может начать диалог на сайте и продолжить в Telegram.
+- **Поиск заказов.** Поиск по расписанию ChatGPT, проверка оригинальных публикаций, черновики откликов и подборка в Telegram.
+- **Работа с клиентом.** Помощник определяет формат сайта с помощью локального классификатора, уточняет требования и готовит ТЗ и предварительную смету. Диалог доступен на сайте и в Telegram без внешнего платного API.
 
 [Описание и исходники](https://github.com/popa-vevivo/Vevivo-Studio#ии-агенты-студии) · [Реализация на GitHub](https://github.com/popa-vevivo/Vevivo-Studio/pull/1)
 
@@ -47,7 +47,7 @@
 | Веб-интерфейсы | HTML, CSS, JavaScript, адаптивная вёрстка |
 | Приложения на Python | Tkinter, CustomTkinter, SQLite, Matplotlib |
 | Серверная часть проектов | Cloudflare Workers, D1, R2 |
-| ИИ-агенты и интеграции | OpenAI Responses API, веб-поиск, Telegram Bot API |
+| Агенты и интеграции | Классификация текста, веб-поиск по расписанию, Telegram Bot API |
 | Разработка и обучение | Git, GitHub, Linux, Unity, C# |
 
 ## Связь и сотрудничество
