@@ -1,58 +1,47 @@
-<div align="center">
+# Bagdan Gafurov
 
-<img src="assets/banner.svg" width="960" alt="vevivo — Багдан. Сайты, приложения и собственные проекты.">
+**Software Engineering Student · Web & Desktop Development**
 
-# Гафуров Багдан · vevivo
+I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. I run Vevivo Studio, where I build websites and client tools. I also develop desktop applications in Python.
 
-**Разрабатываю сайты и приложения. Учусь на инженера-программиста.**
+## Selected Projects
 
-Ташкент, Узбекистан · USAT — University of Science and Advanced Technology
+### Vevivo Studio
 
-[Сайт студии](https://vevivo.cc.cd) · [Написать в Telegram](https://t.me/vevivo_studio) · [Написать в vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo) · [Проекты](https://github.com/popa-vevivo?tab=repositories)
+A web studio site with an interactive project estimator and a client workspace for submitting requests, sharing files, and reviewing designs. The admin dashboard manages requests, pricing, and project communication.
 
-</div>
+**Stack:** JavaScript, Cloudflare Workers, D1, R2, Telegram Bot API  
+[Live website](https://vevivo.cc.cd) · [Source code](https://github.com/popa-vevivo/Vevivo-Studio)
 
-## Обо мне
+### Vevivo Studio Agents
 
-Я Багдан, студент USAT и автор Vevivo Studio. Создаю сайты, работаю над собственными приложениями и учусь через практику — от небольших учебных систем до проектов с личным кабинетом и серверной частью.
+Two tools for project discovery and client intake. One verifies and deduplicates public project listings and prepares draft replies. The other turns a conversation into a brief and preliminary estimate using the studio's pricing. Clients can start the brief on the site and continue in Telegram with the same conversation history.
 
-Мне интересны понятные интерфейсы и полезные повседневные инструменты. Помимо веб-разработки, занимаюсь Python и изучаю разработку игр на Unity и C#.
+**Stack:** JavaScript, Node.js, Telegram Bot API  
+[Source code and local demo](https://github.com/popa-vevivo/vevivo-studio-agents)
 
-## Избранные проекты
+### FinanceFlow
 
-| Проект | Что внутри | Технологии |
-| --- | --- | --- |
-| **[Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio)** | Сайт студии с калькулятором, заявками и кабинетом клиента. Для сайта и Telegram разработаны два ИИ-агента. [Открыть сайт](https://vevivo.cc.cd) | JavaScript, Cloudflare Workers, D1, R2, Telegram Bot API |
-| **[Vevivo Studio Agents](https://github.com/popa-vevivo/vevivo-studio-agents)** | Подборки открытых заказов и помощник по брифу со сметой. Локальная демонстрация и тесты. | JavaScript, Node.js, Telegram Bot API |
-| **[FinanceFlow](https://github.com/popa-vevivo/FinanceFlow)** | Настольный учёт доходов и расходов с категориями, месячным балансом и графиками | Python, CustomTkinter, SQLite, Matplotlib |
-| **[School System](https://github.com/popa-vevivo/School-System)** | Учебная школьная система с расписанием, учениками, преподавателями, оценками и экспортом | Python, Tkinter, JSON, CSV |
-| **[LibrarySRM](https://github.com/popa-vevivo/LibrarySRM)** | Учебный учёт библиотечных книг, выдач, возвратов и сроков | Python, Tkinter |
-| **[SuperMarketSRM](https://github.com/popa-vevivo/SuperMarketSRM)** | Консольный каталог товаров, складские остатки, продажи, штрихкоды и чеки | Python, JSON, python-barcode, Pillow |
-| **[КОКОС](https://github.com/popa-vevivo/COCONUT-WEBSITE)** | Концепт лендинга вымышленного оператора с тарифами и анимациями | HTML, CSS, JavaScript |
+A desktop app for tracking income, expenses, and savings goals. It stores data locally in SQLite and includes spending charts, currency conversion, and Excel exports. The latest release includes a Windows installer.
 
-## Кейс · Агенты Vevivo Studio
+**Stack:** Python, CustomTkinter, SQLite, Matplotlib, openpyxl  
+[Source code](https://github.com/popa-vevivo/FinanceFlow) · [Windows release](https://github.com/popa-vevivo/FinanceFlow/releases/latest)
 
-- **Поиск заказов.** Поиск по расписанию ChatGPT, проверка оригинальных публикаций, черновики откликов и подборка в Telegram.
-- **Работа с клиентом.** Помощник определяет формат сайта с помощью локального классификатора, уточняет требования и готовит ТЗ и предварительную смету. Диалог доступен на сайте и в Telegram без внешнего платного API.
+## Additional Projects
 
-[Репозиторий агентов и демонстрация](https://github.com/popa-vevivo/vevivo-studio-agents) · [Интеграция в Vevivo Studio](https://github.com/popa-vevivo/Vevivo-Studio#ии-агенты-студии)
-
-## Сейчас в работе
-
-Развиваю **vevivo**, собственный мессенджер для общения и студенческих сообществ. Дорабатываю интерфейс, обмен сообщениями и работу на мобильных устройствах.
-
-## С чем работаю
-
-| Направление | Инструменты |
+| Project | Overview |
 | --- | --- |
-| Веб-интерфейсы | HTML, CSS, JavaScript, адаптивная вёрстка |
-| Приложения на Python | Tkinter, CustomTkinter, SQLite, Matplotlib |
-| Серверная часть проектов | Cloudflare Workers, D1, R2 |
-| Агенты и интеграции | Классификация текста, веб-поиск по расписанию, Telegram Bot API |
-| Разработка и обучение | Git, GitHub, Linux, Unity, C# |
+| [School System](https://github.com/popa-vevivo/School-System) | Python desktop project for schedules, student and teacher records, grades, and CSV exports. |
+| [LibrarySRM](https://github.com/popa-vevivo/LibrarySRM) | Tkinter app for a library catalog, loans, returns, and due dates. |
+| [SuperMarketSRM](https://github.com/popa-vevivo/SuperMarketSRM) | Python command-line tool for inventory, sales, barcodes, and receipts. |
+| [Coconut](https://github.com/popa-vevivo/COCONUT-WEBSITE) | Landing page concept for a fictional mobile carrier, with pricing plans and animations. |
 
-## Связь и сотрудничество
+## Currently Building
 
-Развиваю **Vevivo Studio** и открыт к обсуждению небольших веб-проектов: лендингов, сайтов для специалистов и доработок существующих интерфейсов.
+**vevivo** is a messaging app for everyday conversations and student communities. My current focus is on the messaging experience and mobile usability. I also explore game development with Unity and C#.
 
-**[vevivo.cc.cd](https://vevivo.cc.cd)** · **[Telegram @vevivo_studio](https://t.me/vevivo_studio)** · **[vevivo @vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo)**
+## Contact
+
+I’m open to landing pages, small business websites, and improvements to existing sites.
+
+[Telegram](https://t.me/vevivo_studio) · [vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo)

@@ -1,40 +1,30 @@
-# Оформление GitHub-профиля
+# GitHub Profile Setup
 
-Главная страница: [README.md](../README.md). Баннер: [banner.svg](../assets/banner.svg).
+The public repository `popa-vevivo/popa-vevivo` displays its root [README.md](../README.md) on the GitHub profile. The [vevivo banner](../assets/banner.svg) is available as a brand asset.
 
-## Главная страница
+## Profile Details
 
-Публичный репозиторий `popa-vevivo/popa-vevivo` выводит свой корневой `README.md` на странице профиля. README уже размещён в этом репозитории.
-
-Имя профиля: **Багдан · vevivo**
-
-Короткая биография:
-
-> Студент USAT · Ташкент. Разрабатываю сайты и приложения на Python. Автор Vevivo Studio, развиваю мессенджер vevivo.
-
-Сайт: https://vevivo.cc.cd
-
-Публичная рабочая связь: https://t.me/vevivo_studio
-
-## Закреплённые проекты
-
-Рекомендуемый порядок: Vevivo-Studio, FinanceFlow, School-System, LibrarySRM, SuperMarketSRM, COCONUT-WEBSITE.
-
-## Короткие описания репозиториев
-
-Это подготовленные тексты для поля About. Изменение README не меняет поле About автоматически.
-
-| Репозиторий | Описание |
+| Field | Suggested value |
 | --- | --- |
-| Vevivo-Studio | Сайт веб-студии: услуги, калькулятор, заявки и кабинет клиента. JavaScript, Cloudflare Workers, D1, R2. |
-| School-System | Учебная школьная система: расписание, ученики, преподаватели, оценки и экспорт. Python, Tkinter, JSON, CSV. |
-| SuperMarketSRM | Консольная система магазина: товары, остатки, продажи, штрихкоды и чеки. Python, JSON, python-barcode. |
+| Display name | Bagdan Gafurov |
+| Bio | Software engineering student at USAT. I build websites and Python desktop apps. Creator of Vevivo Studio. |
+| Website | https://vevivo.cc.cd |
+| Business contact | https://t.me/vevivo_studio |
 
-У FinanceFlow, LibrarySRM и COCONUT-WEBSITE уже есть описания. Для приватных проектов при необходимости можно использовать:
+## Pinned Repositories
 
-- PythonProject — Экспериментальный Telegram-бот на Python: текстовые ответы, статистика, напоминания и административные команды.
-- My-project — Учебная заготовка Unity 6: стартовая сцена, URP и Input System.
+Suggested order: Vevivo Studio, Vevivo Studio Agents, FinanceFlow, School System, LibrarySRM, and Coconut.
 
-Приватные проекты не включены в публичную витрину.
+## Repository Descriptions
 
-FinanceFlow-Next исключён из портфолио по решению владельца. Его удаление — отдельное действие в настройках репозитория.
+GitHub displays each repository's About description on its pinned card. Edit this field in the repository settings.
+
+| Repository | Description |
+| --- | --- |
+| Vevivo-Studio | Web studio site with a price estimator, project intake, and a client workspace. |
+| vevivo-studio-agents | Project discovery and client intake tools for Vevivo Studio, with a local demo. |
+| FinanceFlow | Desktop personal finance tracker with savings goals, charts, and Excel exports. |
+| School-System | Python desktop app for school schedules, grades, student records, and CSV exports. |
+| LibrarySRM | Tkinter app for managing a library catalog, loans, returns, and due dates. |
+| SuperMarketSRM | Python command-line tool for inventory, sales, barcodes, and receipts. |
+| COCONUT-WEBSITE | Landing page concept for a fictional mobile carrier. |
