@@ -7,7 +7,7 @@ The public repository `popa-vevivo/popa-vevivo` displays its root [README.md](..
 | Field | Suggested value |
 | --- | --- |
 | Display name | Bagdan Gafurov |
-| Bio | Software engineering student at USAT. I build websites and Python desktop apps. Creator of Vevivo Studio. |
+| Bio | Junior web developer and USAT student. I build with JavaScript and Cloudflare Workers. Open to junior roles and internships. |
 | Website | https://vevivo.cc.cd |
 | Business contact | https://t.me/vevivo_studio |
 
