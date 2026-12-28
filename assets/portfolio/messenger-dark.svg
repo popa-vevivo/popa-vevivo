@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="112" viewBox="0 0 820 112" role="img" aria-labelledby="title">
+  <title id="title">vevivo messenger</title>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2E1B48"/>
+      <stop offset="1" stop-color="#1B142C"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="818" height="110" rx="18" fill="url(#surface)" stroke="#7755AD" stroke-width="1.6"/>
+  <rect x="20" y="26" width="60" height="60" rx="14" fill="#3A225E"/>
+  <g transform="translate(26 32)" fill="none" stroke="#C5A5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 12H8a4 4 0 0 0-4 4v14a4 4 0 0 0 4 4h4v8l9-8h19a4 4 0 0 0 4-4V16a4 4 0 0 0-4-4Z"/><path d="m17 22 5 6 10-10"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="108" y="51" fill="#FAF6FF" font-size="43" font-weight="700">vevivo messenger</text>
+    <text x="109" y="83" fill="#D8C8EE" font-size="27">Messaging for student communities</text>
+  </g>
+  <g transform="translate(755 56)">
+    <circle r="22" fill="#3A225E"/>
+    <path d="M-8 8 8-8m-13 0H8V5" fill="none" stroke="#C5A5FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,13 +1,13 @@
 # GitHub Profile Setup
 
-The public repository `popa-vevivo/popa-vevivo` displays its root [README.md](../README.md) on the GitHub profile. The [vevivo banner](../assets/banner.svg) is available as a brand asset.
+The public repository `popa-vevivo/popa-vevivo` displays its root [README.md](../README.md) on the GitHub profile. The cover and project cards live in `assets/portfolio/` and have light and dark variants.
 
 ## Profile Details
 
 | Field | Suggested value |
 | --- | --- |
 | Display name | Bagdan Gafurov |
-| Bio | Junior web developer and USAT student. I build with JavaScript and Cloudflare Workers. Open to junior roles and internships. |
+| Bio | Junior AI Developer \| AI Agents & Web Integrations. Software engineering student at USAT. Open to junior AI roles and internships. |
 | Website | https://vevivo.cc.cd |
 | Business contact | https://t.me/vevivo_studio |
 
