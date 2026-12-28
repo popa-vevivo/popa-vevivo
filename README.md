@@ -1,28 +1,64 @@
-# Bagdan Gafurov
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/header-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/header-dark.svg">
+    <img src="assets/portfolio/header-dark.svg" width="820" alt="Bagdan Gafurov">
+  </picture>
+</h1>
 
 **Junior Web Developer · JavaScript & Cloudflare Workers**
 
-I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. I run Vevivo Studio, where I build websites and client tools. I also develop desktop applications in Python.
+I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I work on websites, tools for clients, and assistants for project intake. I also work on desktop applications in Python.
 
 ## Selected Projects
 
-### Vevivo Studio
+<h3>
+  <a href="https://github.com/popa-vevivo/Vevivo-Studio">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/studio-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/studio-dark.svg">
+      <img src="assets/portfolio/studio-dark.svg" width="820" alt="Vevivo Studio">
+    </picture>
+  </a>
+</h3>
 
 A web studio site with an interactive project estimator and a client workspace for submitting requests, sharing files, and reviewing designs. The admin dashboard manages requests, pricing, and project communication.
+
+**My role:** I defined requirements for the estimator and client workspace, reviewed the site from a client's perspective, and reported issues in the request process and theme switching.
 
 **Stack:** JavaScript, Cloudflare Workers, D1, R2, Telegram Bot API  
 [Case study](https://github.com/popa-vevivo/Vevivo-Studio/blob/main/docs/case-study.md) · [Live website](https://vevivo.cc.cd/?lang=en) · [Source code](https://github.com/popa-vevivo/Vevivo-Studio)
 
-### Vevivo Studio Agents
+<h3>
+  <a href="https://github.com/popa-vevivo/vevivo-studio-agents">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/agents-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/agents-dark.svg">
+      <img src="assets/portfolio/agents-dark.svg" width="820" alt="Vevivo Studio Agents">
+    </picture>
+  </a>
+</h3>
 
-Two tools for project discovery and client intake. One verifies and deduplicates public project listings and prepares draft replies. The other turns a conversation into a brief and preliminary estimate using the studio's pricing. Clients can start the brief on the site and continue in Telegram with the same conversation history.
+One tool verifies and deduplicates public project listings and prepares draft replies. The other turns a conversation into a brief and preliminary estimate based on the studio's pricing. Clients can start the brief on the site and pick it up in Telegram.
+
+**My role:** I wrote the intake scenarios and tested them from a separate account. I found that the assistant repeated the deadline question for answers like “one month,” and that submitted briefs needed to identify the sender and provide a way to follow up. I verified the updated workflow.
 
 **Stack:** JavaScript, Node.js, Telegram Bot API  
-[Source code and local demo](https://github.com/popa-vevivo/vevivo-studio-agents)
+[Source code and local demo](https://github.com/popa-vevivo/vevivo-studio-agents#quick-demo)
 
-### FinanceFlow
+<h3>
+  <a href="https://github.com/popa-vevivo/FinanceFlow">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/finance-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/finance-dark.svg">
+      <img src="assets/portfolio/finance-dark.svg" width="820" alt="FinanceFlow">
+    </picture>
+  </a>
+</h3>
 
 A desktop app for tracking income, expenses, and savings goals. It stores data locally in SQLite and includes spending charts, currency conversion, and Excel exports. The latest release includes a Windows installer.
+
+**My role:** I shaped the requirements around everyday income and expense tracking, reviewed the desktop workflow, and requested a Windows installer for regular use.
 
 **Stack:** Python, CustomTkinter, SQLite, Matplotlib, openpyxl  
 [Quick demo and source code](https://github.com/popa-vevivo/FinanceFlow#quick-demo) · [Windows release](https://github.com/popa-vevivo/FinanceFlow/releases/latest)
