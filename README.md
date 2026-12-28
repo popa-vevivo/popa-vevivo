@@ -10,7 +10,7 @@
 
 I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I define product workflows, write scenarios for AI assistants, and test how they work on the website and in Telegram.
 
-[Selected projects](#selected-projects) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact)
+[Selected projects](#selected-projects) · [Walkthroughs](#project-walkthroughs) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact)
 
 ## Selected Projects
 
@@ -67,6 +67,56 @@ I defined the daily tracking workflow, reviewed how the app fit day-to-day use, 
 
 Python · CustomTkinter · SQLite · Matplotlib · openpyxl  
 [Try the Excel demo](https://github.com/popa-vevivo/FinanceFlow#quick-demo) · [Windows installer](https://github.com/popa-vevivo/FinanceFlow/releases/latest)
+
+## Project Walkthroughs
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/intake-flow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/intake-flow-dark.svg">
+  <img src="assets/portfolio/intake-flow-dark.svg" width="820" alt="Vevivo Studio intake workflow: a client message becomes a brief and an estimate">
+</picture>
+
+<details>
+<summary><strong>Open the Studio Agents chat demo</strong></summary>
+
+**Client:** I need a landing page for a coffee shop.  
+**Assistant:** What sections or features do you need?  
+**Client:** A menu and a contact form.  
+**Assistant:** When do you need it?  
+**Client:** No deadline.
+
+**Demo result:** A landing-page brief with a menu, a contact form, and a preliminary estimate of **480,000 UZS**.
+
+[Run the demo](https://github.com/popa-vevivo/vevivo-studio-agents#quick-demo) · [See the scenario tests](https://github.com/popa-vevivo/vevivo-studio-agents/blob/main/test/agents.test.mjs)
+
+</details>
+
+<details>
+<summary><strong>See a submitted request in Vevivo Studio</strong></summary>
+
+A client configures the estimate, fills out a request, and opens the saved project in the client workspace. This screenshot uses a fictional coffee shop.
+
+![The Vevivo Studio client workspace shows the new landing page request, estimated price, and selected options](https://raw.githubusercontent.com/popa-vevivo/Vevivo-Studio/main/docs/images/client-workspace.jpg)
+
+[Open the estimator](https://vevivo.cc.cd/?lang=en#calculator) · [Read the case study](https://github.com/popa-vevivo/Vevivo-Studio/blob/main/docs/case-study.md)
+
+[![Vevivo Studio build and test status](https://github.com/popa-vevivo/Vevivo-Studio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/popa-vevivo/Vevivo-Studio/actions/workflows/ci.yml)
+
+</details>
+
+<details>
+<summary><strong>Reveal the FinanceFlow Excel demo</strong></summary>
+
+The demo records fictional transactions, reserves part of the balance for a laptop, and generates an Excel workbook with six sheets.
+
+- Income: **4,000,000 UZS**
+- Expenses: **1,120,000 UZS**
+- Reserved for savings: **500,000 UZS**
+- Available to spend: **2,380,000 UZS**
+
+[Generate the demo workbook](https://github.com/popa-vevivo/FinanceFlow#quick-demo) · [Windows installer](https://github.com/popa-vevivo/FinanceFlow/releases/latest)
+
+</details>
 
 ## Additional Projects
 
