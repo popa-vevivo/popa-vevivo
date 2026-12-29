@@ -41,6 +41,21 @@ JavaScript · Node.js · Telegram Bot API
 [Run the local demo](https://github.com/popa-vevivo/vevivo-studio-agents#quick-demo) · [View tests](https://github.com/popa-vevivo/vevivo-studio-agents/blob/main/test/agents.test.mjs)
 
 <h3>
+  <a href="https://github.com/popa-vevivo/poop">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/vevivo-ai-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/vevivo-ai-dark.svg">
+      <img src="assets/portfolio/vevivo-ai-dark.svg" width="820" alt="Vevivo AI">
+    </picture>
+  </a>
+</h3>
+
+A serverless Telegram assistant that routes text requests by complexity, switches between configured providers when one is unavailable, and keeps separate conversations in its Mini App. It accepts photos, documents, voice messages, and video through modality-specific AI routes.
+
+JavaScript · Cloudflare Workers · Workers KV · Telegram Bot API · Gemini · Groq · OpenRouter  
+[View the source](https://github.com/popa-vevivo/poop) · [Read the deployment guide](https://github.com/popa-vevivo/poop/blob/main/cloudflare/README.md)
+
+<h3>
   <a href="https://github.com/popa-vevivo/Vevivo-Studio">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/studio-light.svg">
