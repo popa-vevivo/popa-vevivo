@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="112" viewBox="0 0 820 112" role="img" aria-labelledby="title">
+  <title id="title">Vevivo AI</title>
+  <defs><linearGradient id="surface" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E2F6F2"/><stop offset="1" stop-color="#F7FCFB"/></linearGradient></defs>
+  <rect x="1" y="1" width="818" height="110" rx="18" fill="url(#surface)" stroke="#168E85" stroke-width="1.6"/>
+  <rect x="20" y="26" width="60" height="60" rx="14" fill="#CBEDE7"/>
+  <g transform="translate(30 34)" fill="none" stroke="#137C73" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 7h32a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H17l-9 7v-7H4a5 5 0 0 1-5-5V12a5 5 0 0 1 5-5Z"/>
+    <path d="M10 18h18M10 24h12"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="108" y="51" fill="#183E3A" font-size="43" font-weight="700">Vevivo AI</text>
+    <text x="110" y="79" fill="#4F746E" font-size="17">Telegram assistant · model routing · Mini App</text>
+  </g>
+</svg>
