@@ -187,14 +187,14 @@
 <rect x="716" y="177" width="24" height="18" rx="4" fill="#E8DDF6"/>
 <rect x="716" y="201" width="24" height="18" rx="4" fill="#E8DDF6"/>
 <rect x="746" y="57" width="24" height="18" rx="4" fill="#633699" class="ping" style="--delay:1.05s"/>
-<rect x="746" y="81" width="24" height="18" rx="4" fill="#8859C4"/>
+<rect x="746" y="81" width="24" height="18" rx="4" fill="#AE86DB"/>
 <rect x="746" y="105" width="24" height="18" rx="4" fill="#CEB8EC" class="ping" style="--delay:0.00s"/>
 <rect x="746" y="129" width="24" height="18" rx="4" fill="#E8DDF6"/>
 <rect x="746" y="153" width="24" height="18" rx="4" fill="#E8DDF6"/>
 <rect x="746" y="177" width="24" height="18" rx="4" fill="#CEB8EC"/>
 <rect x="746" y="201" width="24" height="18" rx="4" fill="#633699" class="ping" style="--delay:1.40s"/>
 <rect x="776" y="57" width="24" height="18" rx="4" fill="#8859C4"/>
-<rect x="776" y="81" width="24" height="18" rx="4" fill="#AE86DB" class="ping" style="--delay:0.35s"/>
+<rect x="776" y="81" width="24" height="18" rx="4" fill="#8859C4" class="ping" style="--delay:0.35s"/>
 <rect x="776" y="105" width="24" height="18" rx="4" fill="#E8DDF6" opacity=".36"/>
 <rect x="776" y="129" width="24" height="18" rx="4" fill="#E8DDF6" opacity=".36"/>
 <rect x="776" y="153" width="24" height="18" rx="4" fill="#E8DDF6" opacity=".36"/>
