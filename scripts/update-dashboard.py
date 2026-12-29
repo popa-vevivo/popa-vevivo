@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from itertools import groupby
 import json
 import os
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 import re
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
@@ -21,14 +21,6 @@ from dashboard_animation import animated_gif
 API = "https://api.github.com"
 WIDTH = 820
 FEATURED_REPOSITORIES = {"Vevivo-Studio", "vevivo-studio-agents", "FinanceFlow", "poop"}
-SOURCE_TYPES = {
-    ".mjs": "JavaScript",
-    ".js": "JavaScript",
-    ".py": "Python",
-    ".html": "HTML",
-    ".css": "CSS",
-}
-EXCLUDED_DIRECTORIES = {"build", "dist", "node_modules", "vendor", "__pycache__"}
 THEMES = {
     "dark": {
         "background": "#170F25", "background_end": "#201230", "panel": "#2A1D3D",
@@ -124,19 +116,9 @@ def fetch_profile(login):
         page += 1
 
     def fetch_source_languages(repo):
-        tree_url = f"{API}/repos/{repo['full_name']}/git/trees/{repo['default_branch']}?recursive=1"
-        listing = json.loads(request(tree_url, token))
-        if listing.get("truncated"):
-            raise ValueError(f"GitHub returned an incomplete source tree for {repo['name']}")
-        sizes = Counter()
-        for item in listing["tree"]:
-            path = PurePosixPath(item["path"])
-            if item["type"] != "blob" or EXCLUDED_DIRECTORIES.intersection(path.parts):
-                continue
-            language = SOURCE_TYPES.get(path.suffix.lower())
-            if language:
-                sizes[language] += item["size"]
-        return sizes
+        endpoint = f"{API}/repos/{repo['full_name']}/languages"
+        detected = json.loads(request(endpoint, token))
+        return Counter({name: int(size) for name, size in detected.items()})
 
     featured = [repo for repo in repos if repo["name"] in FEATURED_REPOSITORIES]
     languages = Counter()
@@ -206,7 +188,7 @@ def focus_card(theme):
     body = []
     for index, (name, current) in enumerate(rows):
         y = 94 + index * 93
-        color = theme["colors"][index]
+        color = theme["colors"][index % len(theme["colors"]) ]
         signal = ((648, 0), (669, 0), (677, -12), (689, 12), (701, -12), (710, 0), (770, 0))
         points = " ".join(f"{x},{y + 42 + offset}" for x, offset in signal)
         body.extend([
@@ -272,13 +254,13 @@ def languages_card(theme, languages):
         body = [label(24, 119, "No featured source data yet.", theme["muted"], 27)]
         return panel(theme, "languages", "Featured languages", body, 139)
 
-    labels = languages.most_common(4)
+    labels = languages.most_common()
     total = languages.total()
     remainder = total - sum(count for _, count in labels)
     if remainder:
         labels.append(("Other", remainder))
 
-    body = [label(24, 113, "Source volume in featured projects", theme["muted"], 26)]
+    body = [label(24, 113, "All GitHub-detected languages in featured projects", theme["muted"], 26)]
     for index, (name, count) in enumerate(labels):
         x = 24 + (index % 2) * 392
         y = 130 + (index // 2) * 77
