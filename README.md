@@ -37,9 +37,6 @@ The intake assistant turns a client conversation into a brief and an estimate. C
 
 The screen demo uses the local preview with fictional data. It follows the conversation, the saved brief, and the client's submitted request. [MP4 file](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-demo.mp4)
 
-**My contribution**  
-I wrote intake scenarios and tested them from a second account. I found a loop on answers like “one month” and verified the updates to deadline handling and contact details on submitted briefs.
-
 JavaScript · Node.js · Telegram Bot API  
 [Run the local demo](https://github.com/popa-vevivo/vevivo-studio-agents#quick-demo) · [View tests](https://github.com/popa-vevivo/vevivo-studio-agents/blob/main/test/agents.test.mjs)
 
@@ -55,9 +52,6 @@ JavaScript · Node.js · Telegram Bot API
 
 A studio website with live estimates, project requests, and a workspace for messages, files, and design review.
 
-**My contribution**  
-I defined requirements for the estimator and client workspace, reviewed the request flow, and reported issues with submissions, navigation, and theme switching.
-
 JavaScript · Cloudflare Workers · D1 · R2 · Telegram Bot API  
 [Read the case study](https://github.com/popa-vevivo/Vevivo-Studio/blob/main/docs/case-study.md) · [Open the site](https://vevivo.cc.cd/?lang=en) · [View CI](https://github.com/popa-vevivo/Vevivo-Studio/actions/workflows/ci.yml)
 
@@ -72,9 +66,6 @@ JavaScript · Cloudflare Workers · D1 · R2 · Telegram Bot API
 </h3>
 
 A desktop app for tracking income, expenses, and savings goals, with local category suggestions, currency conversion, and Excel reports.
-
-**My contribution**  
-I defined the daily tracking workflow, reviewed how the app fit day-to-day use, and specified a Windows installer so it could be installed directly.
 
 Python · CustomTkinter · SQLite · Matplotlib · openpyxl  
 [Try the Excel demo](https://github.com/popa-vevivo/FinanceFlow#quick-demo) · [Windows installer](https://github.com/popa-vevivo/FinanceFlow/releases/latest)
