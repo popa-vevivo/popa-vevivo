@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="293" viewBox="0 0 820 293" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="386" viewBox="0 0 820 386" role="img" aria-labelledby="title desc">
   <title id="title">Current focus</title>
-  <desc id="desc">Vevivo Studio Agents and mobile messaging for vevivo messenger.</desc>
+  <desc id="desc">Vevivo Studio Agents, Vevivo AI, and vevivo messenger.</desc>
   <defs>
     <linearGradient id="panel" x2="100%" y2="100%">
       <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
@@ -12,11 +12,11 @@
       <stop stop-color="#C49DE6" stop-opacity=".16"/>
       <stop offset="1" stop-color="#C49DE6" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="283" rx="23"/></clipPath>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="376" rx="23"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="818" height="283" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="818" height="376" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
   <g clip-path="url(#panel-clip)">
-    <rect x="1" y="1" width="818" height="283" rx="0" fill="url(#halo)"/>
+    <rect x="1" y="1" width="818" height="376" rx="0" fill="url(#halo)"/>
     <path d="M642 1v76M674 1v76M706 1v76M738 1v76M770 1v76M802 1v76M620 23h199M620 55h199"
           fill="none" stroke="#AF85CF" stroke-opacity=".13"/>
   </g>
@@ -37,8 +37,14 @@
 <rect x="24" y="187" width="772" height="81" rx="15" fill="#FAF3FF" stroke="#D5BFEA"/>
 <rect x="43" y="207" width="43" height="43" rx="12" fill="#ECDDF7"/>
 <circle class="focus" cx="64.5" cy="228.5" r="5.5" fill="#5D4BA9"/>
-<text x="104" y="220" fill="#281537" font-size="30" font-weight="700" text-anchor="start">vevivo messenger</text>
-<text x="104" y="250" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Refining everyday messaging on mobile</text>
+<text x="104" y="220" fill="#281537" font-size="30" font-weight="700" text-anchor="start">Vevivo AI</text>
+<text x="104" y="250" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Building a multimodal Telegram assistant</text>
 <polyline class="focus-signal" points="648,229 669,229 677,217 689,241 701,217 710,229 770,229" fill="none" stroke="#5D4BA9" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="280" width="772" height="81" rx="15" fill="#FAF3FF" stroke="#D5BFEA"/>
+<rect x="43" y="300" width="43" height="43" rx="12" fill="#ECDDF7"/>
+<circle class="focus" cx="64.5" cy="321.5" r="5.5" fill="#8E3E82"/>
+<text x="104" y="313" fill="#281537" font-size="30" font-weight="700" text-anchor="start">vevivo messenger</text>
+<text x="104" y="343" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Refining everyday messaging on mobile</text>
+<polyline class="focus-signal" points="648,322 669,322 677,310 689,334 701,310 710,322 770,322" fill="none" stroke="#8E3E82" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>
   </g>
 </svg>
