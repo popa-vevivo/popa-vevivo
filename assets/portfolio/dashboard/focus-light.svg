@@ -1,27 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="217" viewBox="0 0 820 217" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="293" viewBox="0 0 820 293" role="img" aria-labelledby="title desc">
   <title id="title">Current focus</title>
   <desc id="desc">Vevivo Studio Agents and mobile messaging for vevivo messenger.</desc>
-  <style>
-  @media (prefers-reduced-motion: no-preference) {
-    .focus { animation: pulse 3s ease-in-out infinite; }
-    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
-    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
-    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
-    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
-  }
-  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
-  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
-  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
-</style>
-  <rect x="1" y="1" width="818" height="203" rx="20" fill="#F9F3FF" stroke="#A98BD0" stroke-width="1.5"/>
-  <g font-family="Arial, sans-serif">
-    <text x="26" y="40" fill="#281440" font-size="34" font-weight="700" text-anchor="start">Current focus</text>
-    <circle cx="36" cy="80" r="6" fill="#7044A7" class="focus"/>
-<text x="55" y="89" fill="#281440" font-size="31" font-weight="700" text-anchor="start">Vevivo Studio Agents</text>
-<text x="55" y="118" fill="#594177" font-size="26" font-weight="400" text-anchor="start">Testing intake and Telegram handoffs</text>
-<circle cx="36" cy="155" r="6" fill="#7044A7"/>
-<text x="55" y="164" fill="#281440" font-size="31" font-weight="700" text-anchor="start">vevivo messenger</text>
-<text x="55" y="193" fill="#594177" font-size="26" font-weight="400" text-anchor="start">Refining everyday messaging on mobile</text>
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%">
+      <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%" y2="100%">
+      <stop stop-color="#AF85CF"/><stop offset="1" stop-color="#D5BFEA"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="95%" cy="0%" r="70%" gradientTransform="translate(0 .20) scale(1 .80)">
+      <stop stop-color="#C49DE6" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#C49DE6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="283" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="818" height="283" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+  <g clip-path="url(#panel-clip)">
+    <rect x="1" y="1" width="818" height="283" rx="0" fill="url(#halo)"/>
+    <path d="M642 1v76M674 1v76M706 1v76M738 1v76M770 1v76M802 1v76M620 23h199M620 55h199"
+          fill="none" stroke="#AF85CF" stroke-opacity=".13"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="#FAF3FF" stroke="#AF85CF"/>
+    <g transform="translate(34 32)" fill="none" stroke="#673498" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 2a9 9 0 1 0 9 9M11 6a5 5 0 1 0 5 5M11 11l8-8m-1 0h2v2"/>
+    </g>
+    <text x="81" y="54" fill="#281537" font-size="35" font-weight="700" text-anchor="start">Current focus</text>
+    
+    <path d="M24 78H796" stroke="#D5BFEA"/>
+    <rect x="24" y="94" width="772" height="81" rx="15" fill="#FAF3FF" stroke="#D5BFEA"/>
+<rect x="43" y="114" width="43" height="43" rx="12" fill="#ECDDF7"/>
+<circle class="focus" cx="64.5" cy="135.5" r="5.5" fill="#763AAE"/>
+<text x="104" y="127" fill="#281537" font-size="30" font-weight="700" text-anchor="start">Vevivo Studio Agents</text>
+<text x="104" y="157" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Testing intake and Telegram handoffs</text>
+<polyline class="focus-signal" points="648,136 669,136 677,124 689,148 701,124 710,136 770,136" fill="none" stroke="#763AAE" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>
+<rect x="24" y="187" width="772" height="81" rx="15" fill="#FAF3FF" stroke="#D5BFEA"/>
+<rect x="43" y="207" width="43" height="43" rx="12" fill="#ECDDF7"/>
+<circle class="focus" cx="64.5" cy="228.5" r="5.5" fill="#5D4BA9"/>
+<text x="104" y="220" fill="#281537" font-size="30" font-weight="700" text-anchor="start">vevivo messenger</text>
+<text x="104" y="250" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Refining everyday messaging on mobile</text>
+<polyline class="focus-signal" points="648,229 669,229 677,217 689,241 701,217 710,229 770,229" fill="none" stroke="#5D4BA9" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>
   </g>
 </svg>

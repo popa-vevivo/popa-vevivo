@@ -1,38 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="224" viewBox="0 0 820 224" role="img" aria-labelledby="title desc">
-  <title id="title">Featured project languages</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="299" viewBox="0 0 820 299" role="img" aria-labelledby="title desc">
+  <title id="title">Featured languages</title>
   <desc id="desc">JavaScript: 62.4%, Python: 18.9%, CSS: 9.4%, HTML: 9.3%</desc>
-  <style>
-  @media (prefers-reduced-motion: no-preference) {
-    .focus { animation: pulse 3s ease-in-out infinite; }
-    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
-    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
-    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
-    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
-  }
-  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
-  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
-  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
-</style>
-  <rect x="1" y="1" width="818" height="210" rx="20" fill="#F9F3FF" stroke="#A98BD0" stroke-width="1.5"/>
-  <g font-family="Arial, sans-serif">
-    <text x="26" y="40" fill="#281440" font-size="34" font-weight="700" text-anchor="start">Featured project languages</text>
-    <text x="26" y="72" fill="#594177" font-size="25" font-weight="400" text-anchor="start">Source bytes in the three featured repositories</text>
-<clipPath id="track"><rect x="26" y="90" width="768" height="24" rx="12"/></clipPath>
-<rect x="26" y="90" width="768" height="24" rx="12" fill="#E5D8F4"/>
-<g clip-path="url(#track)"><g class="bar">
-<rect x="26" y="90" width="478.922" height="24" rx="0" fill="#6842A0"/>
-<rect x="504.922" y="90" width="145.526" height="24" rx="0" fill="#8652BD"/>
-<rect x="650.448" y="90" width="72.0508" height="24" rx="0" fill="#A570D5"/>
-<rect x="722.498" y="90" width="71.5015" height="24" rx="0" fill="#775DB6"/>
-</g></g>
-<rect x="26" y="131" width="20" height="20" rx="5" fill="#6842A0"/>
-<text x="56" y="149" fill="#281440" font-size="27" font-weight="700" text-anchor="start">JavaScript  62.4%</text>
-<rect x="410" y="131" width="20" height="20" rx="5" fill="#8652BD"/>
-<text x="440" y="149" fill="#281440" font-size="27" font-weight="700" text-anchor="start">Python  18.9%</text>
-<rect x="26" y="169" width="20" height="20" rx="5" fill="#A570D5"/>
-<text x="56" y="187" fill="#281440" font-size="27" font-weight="700" text-anchor="start">CSS  9.4%</text>
-<rect x="410" y="169" width="20" height="20" rx="5" fill="#775DB6"/>
-<text x="440" y="187" fill="#281440" font-size="27" font-weight="700" text-anchor="start">HTML  9.3%</text>
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%">
+      <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%" y2="100%">
+      <stop stop-color="#AF85CF"/><stop offset="1" stop-color="#D5BFEA"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="95%" cy="0%" r="70%" gradientTransform="translate(0 .20) scale(1 .80)">
+      <stop stop-color="#C49DE6" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#C49DE6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="289" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="818" height="289" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+  <g clip-path="url(#panel-clip)">
+    <rect x="1" y="1" width="818" height="289" rx="0" fill="url(#halo)"/>
+    <path d="M642 1v76M674 1v76M706 1v76M738 1v76M770 1v76M802 1v76M620 23h199M620 55h199"
+          fill="none" stroke="#AF85CF" stroke-opacity=".13"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="#FAF3FF" stroke="#AF85CF"/>
+    <g transform="translate(34 32)" fill="none" stroke="#673498" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 5 2 11l5 6m8-12 5 6-5 6M13 3l-4 16"/>
+    </g>
+    <text x="81" y="54" fill="#281537" font-size="35" font-weight="700" text-anchor="start">Featured languages</text>
+    
+    <path d="M24 78H796" stroke="#D5BFEA"/>
+    <text x="24" y="113" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Source volume in the three featured projects</text>
+<rect x="24" y="130" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="39" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">JavaScript</text>
+<text x="389" y="161" fill="#763AAE" font-size="26" font-weight="700" text-anchor="end">62.4%</text>
+<rect x="39" y="174" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="39" y="174" width="218.259" height="9" rx="4.5" fill="#763AAE" class="language-fill"/>
+<rect x="416" y="130" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="431" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Python</text>
+<text x="781" y="161" fill="#5D4BA9" font-size="26" font-weight="700" text-anchor="end">18.9%</text>
+<rect x="431" y="174" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="431" y="174" width="66.3202" height="9" rx="4.5" fill="#5D4BA9" class="language-fill"/>
+<rect x="24" y="207" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="39" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">CSS</text>
+<text x="389" y="238" fill="#8E3E82" font-size="26" font-weight="700" text-anchor="end">9.4%</text>
+<rect x="39" y="251" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="39" y="251" width="32.8357" height="9" rx="4.5" fill="#8E3E82" class="language-fill"/>
+<rect x="416" y="207" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="431" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">HTML</text>
+<text x="781" y="238" fill="#754E9E" font-size="26" font-weight="700" text-anchor="end">9.3%</text>
+<rect x="431" y="251" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="431" y="251" width="32.5853" height="9" rx="4.5" fill="#754E9E" class="language-fill"/>
   </g>
 </svg>

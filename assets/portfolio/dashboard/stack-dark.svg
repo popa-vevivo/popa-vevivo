@@ -1,51 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="256" viewBox="0 0 820 256" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="292" viewBox="0 0 820 292" role="img" aria-labelledby="title desc">
   <title id="title">Tech stack</title>
   <desc id="desc">JavaScript, Node.js, Python, Cloudflare Workers, SQLite, Telegram Bot API</desc>
-  <style>
-  @media (prefers-reduced-motion: no-preference) {
-    .focus { animation: pulse 3s ease-in-out infinite; }
-    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
-    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
-    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
-    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
-  }
-  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
-  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
-  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
-</style>
-  <rect x="1" y="1" width="818" height="242" rx="20" fill="#1B132B" stroke="#684B96" stroke-width="1.5"/>
-  <g font-family="Arial, sans-serif">
-    <text x="26" y="40" fill="#FAF4FF" font-size="34" font-weight="700" text-anchor="start">Tech stack</text>
-    <g class="chip" style="--delay:0.000s">
-<rect x="26" y="61" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
-<rect x="38" y="81" width="10" height="10" rx="2" fill="#C9A5FF"/>
-<text x="60" y="96" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">JavaScript</text>
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%">
+      <stop stop-color="#170F25"/><stop offset="1" stop-color="#201230"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%" y2="100%">
+      <stop stop-color="#755396"/><stop offset="1" stop-color="#49345D"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="95%" cy="0%" r="70%" gradientTransform="translate(0 .20) scale(1 .80)">
+      <stop stop-color="#7444B2" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#7444B2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="282" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="818" height="282" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+  <g clip-path="url(#panel-clip)">
+    <rect x="1" y="1" width="818" height="282" rx="0" fill="url(#halo)"/>
+    <path d="M642 1v76M674 1v76M706 1v76M738 1v76M770 1v76M802 1v76M620 23h199M620 55h199"
+          fill="none" stroke="#755396" stroke-opacity=".13"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="#2A1D3D" stroke="#755396"/>
+    <g transform="translate(34 32)" fill="none" stroke="#E3C4FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 2 2 7l9 5 9-5-9-5zM2 12l9 5 9-5M2 17l9 5 9-5"/>
+    </g>
+    <text x="81" y="54" fill="#FCF5FF" font-size="35" font-weight="700" text-anchor="start">Tech stack</text>
+    
+    <path d="M24 78H796" stroke="#49345D"/>
+    <g class="chip">
+<rect x="24" y="94" width="380" height="51" rx="12" fill="#2A1D3D" stroke="#49345D"/>
+<path d="M40 120l6 -6 6 6 -6 6z" fill="#E1B5FF"/>
+<text x="67" y="129" fill="#FCF5FF" font-size="28" font-weight="700" text-anchor="start">JavaScript</text>
 </g>
-<g class="chip" style="--delay:0.075s">
-<rect x="416" y="61" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
-<rect x="428" y="81" width="10" height="10" rx="2" fill="#C9A5FF"/>
-<text x="450" y="96" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Node.js</text>
+<g class="chip">
+<rect x="416" y="94" width="380" height="51" rx="12" fill="#2A1D3D" stroke="#49345D"/>
+<path d="M432 120l6 -6 6 6 -6 6z" fill="#BBABFF"/>
+<text x="459" y="129" fill="#FCF5FF" font-size="28" font-weight="700" text-anchor="start">Node.js</text>
 </g>
-<g class="chip" style="--delay:0.150s">
-<rect x="26" y="120" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
-<rect x="38" y="140" width="10" height="10" rx="2" fill="#C9A5FF"/>
-<text x="60" y="155" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Python</text>
+<g class="chip">
+<rect x="24" y="156" width="380" height="51" rx="12" fill="#2A1D3D" stroke="#49345D"/>
+<path d="M40 182l6 -6 6 6 -6 6z" fill="#F2BDE6"/>
+<text x="67" y="191" fill="#FCF5FF" font-size="28" font-weight="700" text-anchor="start">Python</text>
 </g>
-<g class="chip" style="--delay:0.225s">
-<rect x="416" y="120" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
-<rect x="428" y="140" width="10" height="10" rx="2" fill="#C9A5FF"/>
-<text x="450" y="155" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Cloudflare Workers</text>
+<g class="chip">
+<rect x="416" y="156" width="380" height="51" rx="12" fill="#2A1D3D" stroke="#49345D"/>
+<path d="M432 182l6 -6 6 6 -6 6z" fill="#C3A0F1"/>
+<text x="459" y="191" fill="#FCF5FF" font-size="28" font-weight="700" text-anchor="start">Cloudflare Workers</text>
 </g>
-<g class="chip" style="--delay:0.300s">
-<rect x="26" y="179" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
-<rect x="38" y="199" width="10" height="10" rx="2" fill="#C9A5FF"/>
-<text x="60" y="214" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">SQLite</text>
+<g class="chip">
+<rect x="24" y="218" width="380" height="51" rx="12" fill="#2A1D3D" stroke="#49345D"/>
+<path d="M40 244l6 -6 6 6 -6 6z" fill="#CDA4E5"/>
+<text x="67" y="253" fill="#FCF5FF" font-size="28" font-weight="700" text-anchor="start">SQLite</text>
 </g>
-<g class="chip" style="--delay:0.375s">
-<rect x="416" y="179" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
-<rect x="428" y="199" width="10" height="10" rx="2" fill="#C9A5FF"/>
-<text x="450" y="214" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Telegram Bot API</text>
+<g class="chip">
+<rect x="416" y="218" width="380" height="51" rx="12" fill="#2A1D3D" stroke="#49345D"/>
+<path d="M432 244l6 -6 6 6 -6 6z" fill="#E1B5FF"/>
+<text x="459" y="253" fill="#FCF5FF" font-size="28" font-weight="700" text-anchor="start">Telegram Bot API</text>
 </g>
   </g>
 </svg>
