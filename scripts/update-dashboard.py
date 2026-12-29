@@ -10,7 +10,7 @@ from html.parser import HTMLParser
 from itertools import groupby
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
@@ -20,6 +20,15 @@ from dashboard_animation import animated_gif
 
 API = "https://api.github.com"
 WIDTH = 820
+FEATURED_REPOSITORIES = {"Vevivo-Studio", "vevivo-studio-agents", "FinanceFlow"}
+SOURCE_TYPES = {
+    ".mjs": "JavaScript",
+    ".js": "JavaScript",
+    ".py": "Python",
+    ".html": "HTML",
+    ".css": "CSS",
+}
+EXCLUDED_DIRECTORIES = {"build", "dist", "node_modules", "vendor", "__pycache__"}
 THEMES = {
     "dark": {
         "background": "#1B132B", "panel": "#26183E", "border": "#684B96",
@@ -119,13 +128,26 @@ def fetch_profile(login):
             break
         page += 1
 
-    def fetch_languages(repo):
-        return json.loads(request(f"{API}/repos/{repo['full_name']}/languages", token))
+    def fetch_source_languages(repo):
+        tree_url = f"{API}/repos/{repo['full_name']}/git/trees/{repo['default_branch']}?recursive=1"
+        listing = json.loads(request(tree_url, token))
+        if listing.get("truncated"):
+            raise ValueError(f"GitHub returned an incomplete source tree for {repo['name']}")
+        sizes = Counter()
+        for item in listing["tree"]:
+            path = PurePosixPath(item["path"])
+            if item["type"] != "blob" or EXCLUDED_DIRECTORIES.intersection(path.parts):
+                continue
+            language = SOURCE_TYPES.get(path.suffix.lower())
+            if language:
+                sizes[language] += item["size"]
+        return sizes
 
+    featured = [repo for repo in repos if repo["name"] in FEATURED_REPOSITORIES]
     languages = Counter()
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=4) as pool:
         calendar = pool.submit(request, f"https://github.com/users/{login}/contributions")
-        for repo_languages in pool.map(fetch_languages, repos):
+        for repo_languages in pool.map(fetch_source_languages, featured):
             languages.update(repo_languages)
     parser = ContributionCalendar()
     parser.feed(calendar.result())
@@ -213,8 +235,8 @@ def stats_card(theme, profile, repos, calendar, updated):
 
 def languages_card(theme, languages):
     if not languages:
-        body = [label(26, 87, "No public language data yet.", theme["muted"], 28)]
-        return panel(theme, "Repository languages", body, 110)
+        body = [label(26, 87, "No featured source data yet.", theme["muted"], 28)]
+        return panel(theme, "Featured project languages", body, 110)
 
     labels = languages.most_common(4)
     total = languages.total()
@@ -223,7 +245,7 @@ def languages_card(theme, languages):
         labels.append(("Other", remainder))
 
     track_width = 768
-    body = [label(26, 72, "Code volume in public, non-fork repositories", theme["muted"], 25),
+    body = [label(26, 72, "Source bytes in the three featured repositories", theme["muted"], 25),
             '<clipPath id="track"><rect x="26" y="90" width="768" height="24" rx="12"/></clipPath>',
             rect(26, 90, track_width, 24, theme["track"], 12),
             '<g clip-path="url(#track)"><g class="bar">']
@@ -240,7 +262,7 @@ def languages_card(theme, languages):
         body.append(label(x + 30, y, f"{name}  {count / total:.1%}", theme["ink"], 27, 700))
     height = 174 + 38 * ((len(labels) - 1) // 2)
     description = ", ".join(f"{name}: {count / total:.1%}" for name, count in labels)
-    return panel(theme, "Repository languages", body, height, description)
+    return panel(theme, "Featured project languages", body, height, description)
 
 
 def activity_card(theme, calendar, updated):
@@ -274,7 +296,7 @@ DASHBOARD_IMAGES = (
     ("focus", "Current focus: studio agents and vevivo messenger"),
     ("stack", "Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API"),
     ("stats", "Public GitHub statistics for repositories, stars, followers, and contributions"),
-    ("languages", "Programming languages by code volume across public repositories"),
+    ("languages", "Languages by source volume in the three featured repositories"),
     ("activity", "GitHub contribution activity across the last 26 weeks"),
 )
 ASSET_START = "<!-- dashboard-assets:start -->"

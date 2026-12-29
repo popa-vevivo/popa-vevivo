@@ -10,52 +10,7 @@
 
 I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I define product workflows, write scenarios for AI assistants, and test how they work on the website and in Telegram.
 
-[Dashboard](#developer-dashboard) · [Selected projects](#selected-projects) · [Walkthroughs](#project-walkthroughs) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact)
-
-## Developer Dashboard
-
-<!-- dashboard-assets:start -->
-
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-light.svg?v=e13f700bdc15">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-dark.svg?v=211e85ad7457">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-light.gif?v=fcb648ce8cee">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-dark.gif?v=0f1aa2e79e50" width="820" alt="Current focus: studio agents and vevivo messenger">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-light.svg?v=4d2f329feafb">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-dark.svg?v=d945dab2b97e">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-light.gif?v=114d9429ddcc">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-dark.gif?v=0c9f4013319d" width="820" alt="Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=050eaa879750">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=1cd94e958ddf">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=746ed4c7e9d7">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=f50ba97820a6" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-light.svg?v=b832f76425bc">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-dark.svg?v=3411a5408c2d">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-light.gif?v=744399406c4e">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-dark.gif?v=18bedf02a67a" width="820" alt="Programming languages by code volume across public repositories">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.svg?v=23f3d99c289d">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.svg?v=d381e82e35c6">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.gif?v=0e58f952310c">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=c269efd84479" width="820" alt="GitHub contribution activity across the last 26 weeks">
-</picture>
-
-Data snapshot 2026-12-29 11:13 UZT.
-
-<!-- dashboard-assets:end -->
-
-[GitHub contributions](https://github.com/popa-vevivo#js-contribution-activity-description) · [Dashboard updates](https://github.com/popa-vevivo/popa-vevivo/actions/workflows/update-profile-dashboard.yml)
+[Selected projects](#selected-projects) · [Walkthroughs](#project-walkthroughs) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact) · [Dashboard](#developer-dashboard)
 
 ## Selected Projects
 
@@ -70,6 +25,14 @@ Data snapshot 2026-12-29 11:13 UZT.
 </h3>
 
 The intake assistant turns a client conversation into a brief and an estimate. Clients can continue in Telegram. A separate tool filters duplicate project listings and drafts replies for review.
+
+[Watch the 29-second demo](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-demo.mp4) · [See a sample chat](#project-walkthroughs)
+
+<a href="https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-demo.mp4">
+  <img src="assets/demo/studio-agents-poster.jpg" width="600" alt="Watch the Vevivo Studio Agents screen demo">
+</a>
+
+The screen demo uses the local preview with fictional data. It follows the conversation, the saved brief, and the client's submitted request.
 
 **My contribution**  
 I wrote intake scenarios and tested them from a second account. I found a loop on answers like “one month” and verified the updates to deadline handling and contact details on submitted briefs.
@@ -243,4 +206,54 @@ I’m working on everyday messaging and mobile usability for student communities
 
 Open to junior AI developer roles and internships.
 
-[Telegram @vevivo_studio](https://t.me/vevivo_studio) · [Message on vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo)
+[Email](mailto:vevivotop62@gmail.com) · [Telegram @vevivo_studio](https://t.me/vevivo_studio) · [Message on vevivo](https://vevivo.calmcivet257.chatgpt.site/app#user=vevivo)
+
+## Developer Dashboard
+
+<details>
+<summary><strong>Expand GitHub activity and project stack</strong></summary>
+
+<!-- dashboard-assets:start -->
+
+<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-light.svg?v=e13f700bdc15">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-dark.svg?v=211e85ad7457">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-light.gif?v=fcb648ce8cee">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-dark.gif?v=0f1aa2e79e50" width="820" alt="Current focus: studio agents and vevivo messenger">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-light.svg?v=4d2f329feafb">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-dark.svg?v=d945dab2b97e">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-light.gif?v=114d9429ddcc">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-dark.gif?v=0c9f4013319d" width="820" alt="Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=050eaa879750">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=1cd94e958ddf">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=746ed4c7e9d7">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=f50ba97820a6" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-light.svg?v=b832f76425bc">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-dark.svg?v=3411a5408c2d">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-light.gif?v=744399406c4e">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-dark.gif?v=18bedf02a67a" width="820" alt="Programming languages by code volume across public repositories">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.svg?v=23f3d99c289d">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.svg?v=d381e82e35c6">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.gif?v=0e58f952310c">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=c269efd84479" width="820" alt="GitHub contribution activity across the last 26 weeks">
+</picture>
+
+Data snapshot 2026-12-29 11:13 UZT.
+
+<!-- dashboard-assets:end -->
+
+[GitHub contributions](https://github.com/popa-vevivo#js-contribution-activity-description) · [Dashboard updates](https://github.com/popa-vevivo/popa-vevivo/actions/workflows/update-profile-dashboard.yml)
+
+</details>
