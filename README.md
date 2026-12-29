@@ -233,10 +233,10 @@ Open to junior AI developer roles and internships.
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=f70e9222bc77">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=830c8ee322d8">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=67d9a92fa840">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=5ec0aeda2a00" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=460f0cdffe4e">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=1c82741b4b19">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=794207a91f77">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=4e85bdf5c9c0" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
 </picture>
 
 <picture>
@@ -253,7 +253,7 @@ Open to junior AI developer roles and internships.
   <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=791711c7bc5e" width="820" alt="GitHub contribution activity across the last 26 weeks">
 </picture>
 
-Data snapshot 2026-12-29 11:41 UZT.
+Data snapshot 2026-12-29 11:45 UZT.
 
 <!-- dashboard-assets:end -->
 
