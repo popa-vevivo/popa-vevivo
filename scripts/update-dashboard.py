@@ -188,7 +188,7 @@ def focus_card(theme):
     body = []
     for index, (name, current) in enumerate(rows):
         y = 94 + index * 93
-        color = theme["colors"][index % len(theme["colors"]) ]
+        color = theme["colors"][index % len(theme["colors"])]
         signal = ((648, 0), (669, 0), (677, -12), (689, 12), (701, -12), (710, 0), (770, 0))
         points = " ".join(f"{x},{y + 42 + offset}" for x, offset in signal)
         body.extend([
@@ -264,7 +264,7 @@ def languages_card(theme, languages):
     for index, (name, count) in enumerate(labels):
         x = 24 + (index % 2) * 392
         y = 130 + (index // 2) * 77
-        color = theme["colors"][index]
+        color = theme["colors"][index % len(theme["colors"])]
         body.extend([
             rect(x, y, 380, 66, theme["panel"], 13, f' stroke="{theme["border"]}"'),
             label(x + 15, y + 31, name, theme["ink"], 27, 700),
