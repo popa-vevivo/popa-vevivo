@@ -31,32 +31,27 @@ SOURCE_TYPES = {
 EXCLUDED_DIRECTORIES = {"build", "dist", "node_modules", "vendor", "__pycache__"}
 THEMES = {
     "dark": {
-        "background": "#1B132B", "panel": "#26183E", "border": "#684B96",
-        "ink": "#FAF4FF", "muted": "#D6C2EF", "accent": "#C9A5FF", "track": "#33234E",
-        "colors": ("#C9A5FF", "#A585F4", "#DDBFFF", "#9168DE", "#C0AFE4"),
-        "heat": ("#302145", "#543C7D", "#7653BC", "#A47CEB", "#D8B9FF"),
+        "background": "#170F25", "background_end": "#201230", "panel": "#2A1D3D",
+        "border": "#49345D", "border_hi": "#755396", "ink": "#FCF5FF", "muted": "#D3C1E6",
+        "accent": "#E3C4FF", "track": "#412B56", "glow": "#7444B2",
+        "colors": ("#E1B5FF", "#BBABFF", "#F2BDE6", "#C3A0F1", "#CDA4E5"),
+        "heat": ("#35264A", "#51366F", "#764EAC", "#AD83E1", "#E3BEFF"),
     },
     "light": {
-        "background": "#F9F3FF", "panel": "#F0E7FC", "border": "#A98BD0",
-        "ink": "#281440", "muted": "#594177", "accent": "#7044A7", "track": "#E5D8F4",
-        "colors": ("#6842A0", "#8652BD", "#A570D5", "#775DB6", "#BF9BE5"),
-        "heat": ("#E8DDF6", "#CEB8EC", "#AE86DB", "#8859C4", "#633699"),
+        "background": "#FCF8FF", "background_end": "#F2E9FC", "panel": "#FAF3FF",
+        "border": "#D5BFEA", "border_hi": "#AF85CF", "ink": "#281537", "muted": "#624879",
+        "accent": "#673498", "track": "#ECDDF7", "glow": "#C49DE6",
+        "colors": ("#763AAE", "#5D4BA9", "#8E3E82", "#754E9E", "#72458D"),
+        "heat": ("#E4D5F1", "#CAB0E7", "#AB81D4", "#8557B5", "#66369A"),
     },
 }
-
-MOTION = """
-  @media (prefers-reduced-motion: no-preference) {
-    .focus { animation: pulse 3s ease-in-out infinite; }
-    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
-    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
-    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
-    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
-  }
-  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
-  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
-  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
-"""
+ICONS = {
+    "focus": "M11 2a9 9 0 1 0 9 9M11 6a5 5 0 1 0 5 5M11 11l8-8m-1 0h2v2",
+    "stack": "M11 2 2 7l9 5 9-5-9-5zM2 12l9 5 9-5M2 17l9 5 9-5",
+    "stats": "M2 20h19M5 16v-4m6 4V8m6 8V3",
+    "languages": "M7 5 2 11l5 6m8-12 5 6-5 6M13 3l-4 16",
+    "activity": "M2 3h18v18H2zM2 8h18M7 1v4m8-4v4M6 12h2m3 0h2m3 0h1M6 16h2m3 0h2",
+}
 
 
 class ContributionCalendar(HTMLParser):
@@ -163,16 +158,39 @@ def label(x, y, value, color, size, weight=400, anchor="start"):
             f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
 
-def panel(theme, title, body, height, description=""):
-    outline = f' stroke="{theme["border"]}" stroke-width="1.5"'
-    canvas_height = height + 12
+def panel(theme, kind, title, body, height, description="", context=""):
+    panel_end = height - 2
+    canvas_height = height + 8
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{canvas_height}" viewBox="0 0 {WIDTH} {canvas_height}" role="img" aria-labelledby="title desc">
   <title id="title">{escape(title)}</title>
   <desc id="desc">{escape(description or title)}</desc>
-  <style>{MOTION}</style>
-  {rect(1, 1, WIDTH - 2, height - 2, theme["background"], 20, outline)}
-  <g font-family="Arial, sans-serif">
-    {label(26, 40, title, theme["ink"], 34, 700)}
+  <defs>
+    <linearGradient id="panel" x2="100%" y2="100%">
+      <stop stop-color="{theme["background"]}"/><stop offset="1" stop-color="{theme["background_end"]}"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="100%" y2="100%">
+      <stop stop-color="{theme["border_hi"]}"/><stop offset="1" stop-color="{theme["border"]}"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="95%" cy="0%" r="70%" gradientTransform="translate(0 .20) scale(1 .80)">
+      <stop stop-color="{theme["glow"]}" stop-opacity=".16"/>
+      <stop offset="1" stop-color="{theme["glow"]}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="{WIDTH - 2}" height="{panel_end}" rx="23"/></clipPath>
+  </defs>
+  {rect(1, 1, WIDTH - 2, panel_end, "url(#panel)", 23, ' stroke="url(#edge)" stroke-width="1.5"')}
+  <g clip-path="url(#panel-clip)">
+    {rect(1, 1, WIDTH - 2, panel_end, "url(#halo)")}
+    <path d="M642 1v76M674 1v76M706 1v76M738 1v76M770 1v76M802 1v76M620 23h199M620 55h199"
+          fill="none" stroke="{theme["border_hi"]}" stroke-opacity=".13"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    {rect(24, 22, 42, 42, theme["panel"], 13, f' stroke="{theme["border_hi"]}"')}
+    <g transform="translate(34 32)" fill="none" stroke="{theme["accent"]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="{ICONS[kind]}"/>
+    </g>
+    {label(81, 54, title, theme["ink"], 35, 700)}
+    {label(795, 53, context, theme["muted"], 24, 400, "end") if context else ""}
+    <path d="M24 78H796" stroke="{theme["border"]}"/>
     {chr(10).join(body)}
   </g>
 </svg>
@@ -186,29 +204,38 @@ def focus_card(theme):
     )
     body = []
     for index, (name, current) in enumerate(rows):
-        y = 62 + index * 75
-        motion = ' class="focus"' if index == 0 else ""
-        body.append(f'<circle cx="36" cy="{y+18}" r="6" fill="{theme["accent"]}"{motion}/>')
-        body.append(label(55, y + 27, name, theme["ink"], 31, 700))
-        body.append(label(55, y + 56, current, theme["muted"], 26))
-    return panel(theme, "Current focus", body, 205,
+        y = 94 + index * 93
+        color = theme["colors"][index]
+        signal = ((648, 0), (669, 0), (677, -12), (689, 12), (701, -12), (710, 0), (770, 0))
+        points = " ".join(f"{x},{y + 42 + offset}" for x, offset in signal)
+        body.extend([
+            rect(24, y, 772, 81, theme["panel"], 15, f' stroke="{theme["border"]}"'),
+            rect(43, y + 20, 43, 43, theme["track"], 12),
+            f'<circle class="focus" cx="64.5" cy="{y + 41.5}" r="5.5" fill="{color}"/>',
+            label(104, y + 33, name, theme["ink"], 30, 700),
+            label(104, y + 63, current, theme["muted"], 26),
+            f'<polyline class="focus-signal" points="{points}" fill="none" '
+            f'stroke="{color}" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>',
+        ])
+    return panel(theme, "focus", "Current focus", body, 285,
                  "Vevivo Studio Agents and mobile messaging for vevivo messenger.")
 
 
 def stack_card(theme):
     tools = ("JavaScript", "Node.js", "Python", "Cloudflare Workers", "SQLite", "Telegram Bot API")
     body = []
-    for i, name in enumerate(tools):
-        x = 26 + (i % 2) * 390
-        y = 61 + (i // 2) * 59
+    for index, name in enumerate(tools):
+        x = 24 + (index % 2) * 392
+        y = 94 + (index // 2) * 62
+        color = theme["colors"][index % len(theme["colors"])]
         body.extend([
-            f'<g class="chip" style="--delay:{i * .075:.3f}s">',
-            rect(x, y, 378, 50, theme["panel"], 12, f' stroke="{theme["border"]}"'),
-            rect(x + 12, y + 20, 10, 10, theme["accent"], 2),
-            label(x + 34, y + 35, name, theme["ink"], 29, 700),
+            '<g class="chip">',
+            rect(x, y, 380, 51, theme["panel"], 12, f' stroke="{theme["border"]}"'),
+            f'<path d="M{x+16} {y+26}l6 -6 6 6 -6 6z" fill="{color}"/>',
+            label(x + 43, y + 35, name, theme["ink"], 28, 700),
             '</g>',
         ])
-    return panel(theme, "Tech stack", body, 244, ", ".join(tools))
+    return panel(theme, "stack", "Tech stack", body, 284, ", ".join(tools))
 
 
 def stats_card(theme, profile, repos, calendar, updated):
@@ -219,24 +246,30 @@ def stats_card(theme, profile, repos, calendar, updated):
         ("Contributions", sum(calendar.values())),
     )
     body = []
-    for i, (name, value) in enumerate(figures):
-        x = 26 + i * 195
-        body.append(f'<g class="metric" style="--delay:{i * .12:.2f}s">')
-        body.append(rect(x, 60, 184, 99, theme["panel"], 12))
-        body.append(label(x + 92, 110, f"{value:,}", theme["accent"], 48, 700, "middle"))
-        body.append(label(x + 92, 143, name, theme["ink"], 23, 700, "middle"))
-        body.append("</g>")
-    body.append(label(26, 190, f"Public GitHub data · Updated {updated:%Y-%m-%d}", theme["muted"], 23))
-    return panel(theme, "GitHub stats", body, 208, "; ".join(
+    for index, (name, value) in enumerate(figures):
+        x = 24 + (index % 2) * 392
+        y = 94 + (index // 2) * 81
+        color = theme["colors"][index]
+        body.extend([
+            '<g class="metric">',
+            rect(x, y, 380, 70, theme["panel"], 13, f' stroke="{theme["border"]}"'),
+            rect(x + 13, y + 18, 3, 34, color, 1.5),
+            label(x + 27, y + 45, name, theme["ink"], 27, 700),
+            '<g class="metric-value">',
+            label(x + 360, y + 49, f"{value:,}", color, 39, 700, "end"),
+            '</g></g>',
+        ])
+    body.append(label(24, 275, f"Updated {updated:%Y-%m-%d}", theme["muted"], 24))
+    return panel(theme, "stats", "GitHub stats", body, 291, "; ".join(
         [f"{name}: {value}" for name, value in figures] +
         ["Stars are counted on non-fork repositories. Contributions cover the public profile's past year."]
-    ))
+    ), context="Public data")
 
 
 def languages_card(theme, languages):
     if not languages:
-        body = [label(26, 87, "No featured source data yet.", theme["muted"], 28)]
-        return panel(theme, "Featured project languages", body, 110)
+        body = [label(24, 119, "No featured source data yet.", theme["muted"], 27)]
+        return panel(theme, "languages", "Featured languages", body, 139)
 
     labels = languages.most_common(4)
     total = languages.total()
@@ -244,25 +277,21 @@ def languages_card(theme, languages):
     if remainder:
         labels.append(("Other", remainder))
 
-    track_width = 768
-    body = [label(26, 72, "Source bytes in the three featured repositories", theme["muted"], 25),
-            '<clipPath id="track"><rect x="26" y="90" width="768" height="24" rx="12"/></clipPath>',
-            rect(26, 90, track_width, 24, theme["track"], 12),
-            '<g clip-path="url(#track)"><g class="bar">']
-    left = 26.0
-    for i, (_, count) in enumerate(labels):
-        width = track_width * count / total
-        body.append(rect(left, 90, width, 24, theme["colors"][i]))
-        left += width
-    body.append("</g></g>")
-    for i, (name, count) in enumerate(labels):
-        x = 26 + (i % 2) * 384
-        y = 149 + (i // 2) * 38
-        body.append(rect(x, y - 18, 20, 20, theme["colors"][i], 5))
-        body.append(label(x + 30, y, f"{name}  {count / total:.1%}", theme["ink"], 27, 700))
-    height = 174 + 38 * ((len(labels) - 1) // 2)
+    body = [label(24, 113, "Source volume in the three featured projects", theme["muted"], 26)]
+    for index, (name, count) in enumerate(labels):
+        x = 24 + (index % 2) * 392
+        y = 130 + (index // 2) * 77
+        color = theme["colors"][index]
+        body.extend([
+            rect(x, y, 380, 66, theme["panel"], 13, f' stroke="{theme["border"]}"'),
+            label(x + 15, y + 31, name, theme["ink"], 27, 700),
+            label(x + 365, y + 31, f"{count / total:.1%}", color, 26, 700, "end"),
+            rect(x + 15, y + 44, 350, 9, theme["track"], 4.5),
+            rect(x + 15, y + 44, 350 * count / total, 9, color, 4.5, ' class="language-fill"'),
+        ])
+    height = 214 + 77 * ((len(labels) - 1) // 2)
     description = ", ".join(f"{name}: {count / total:.1%}" for name, count in labels)
-    return panel(theme, "Featured project languages", body, height, description)
+    return panel(theme, "languages", "Featured languages", body, height, description)
 
 
 def activity_card(theme, calendar, updated):
@@ -274,23 +303,39 @@ def activity_card(theme, calendar, updated):
     active_days = sum(bool(count) for count in counts)
     positive = sorted(count for count in counts if count)
     intensity = {}
-    for i, count in enumerate(positive):
-        intensity.setdefault(count, min(4, 1 + 4 * i // len(positive)))
+    for index, count in enumerate(positive):
+        intensity.setdefault(count, min(4, 1 + 4 * index // len(positive)))
     if positive:
         intensity[positive[-1]] = 4
 
-    body = [label(795, 39, "26 weeks", theme["muted"], 25, anchor="end")]
-    for i, day in enumerate(dates):
-        column, row = divmod(i, 7)
+    body = []
+    for column in range(0, 26, 4):
+        week = dates[column * 7]
+        # The trailing column can be a partial week.
+        if week <= end:
+            body.append(label(25 + column * 29.7, 109, week.strftime("%b %d"), theme["muted"], 20))
+
+    for index, day in enumerate(dates):
+        column, row = divmod(index, 7)
         count = calendar.get(day, 0) if day <= end else 0
         color = theme["heat"][intensity.get(count, 0)]
-        motion = f' class="ping" style="--delay:{i % 5 * .35:.2f}s"' if count and i % 2 == 0 else ""
-        opacity = ' opacity=".36"' if day > end else ""
-        body.append(rect(26 + column * 30, 57 + row * 24, 24, 18, color, 4, motion + opacity))
-    body.append(label(26, 252, f"{active_days} active days · Best streak: {longest} days", theme["ink"], 30, 700))
-    return panel(theme, "Contribution activity", body, 274,
-                 f"Twenty-six weeks ending {end:%Y-%m-%d}. {active_days} active days and a best streak of {longest} days.")
+        motion = f' class="activity-cell" data-column="{column}"' if count else ""
+        opacity = ' opacity=".40"' if day > end else ""
+        body.append(rect(25 + column * 29.7, 121 + row * 23, 24, 18, color, 4, motion + opacity))
 
+    body.extend([
+        label(24, 321, f"{active_days} active days", theme["ink"], 28, 700),
+        f'<path d="M280 302v23" stroke="{theme["border_hi"]}"/>',
+        label(303, 321, f"Best streak: {longest} days", theme["ink"], 27, 700),
+        label(671, 320, "Less", theme["muted"], 20),
+        label(785, 320, "More", theme["muted"], 20, 400, "end"),
+    ])
+    for index, color in enumerate(theme["heat"]):
+        body.append(rect(671 + 24 * index, 289, 18, 13, color, 3))
+
+    return panel(theme, "activity", "Contribution activity", body, 341,
+                 f"Twenty-six weeks ending {end:%Y-%m-%d}. {active_days} active days and a best streak of {longest} days.",
+                 context="26 weeks")
 
 DASHBOARD_IMAGES = (
     ("focus", "Current focus: studio agents and vevivo messenger"),
