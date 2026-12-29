@@ -15,35 +15,44 @@ I study software engineering at the University of Science and Advanced Technolog
 ## Developer Dashboard
 
 <!-- dashboard-assets:start -->
+
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/focus-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/focus-dark.svg">
-  <img src="assets/portfolio/dashboard/focus-dark.svg" width="820" alt="Current focus: studio agents and vevivo messenger">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-light.svg?v=e13f700bdc15">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-dark.svg?v=211e85ad7457">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-light.gif?v=fcb648ce8cee">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/focus-dark.gif?v=0f1aa2e79e50" width="820" alt="Current focus: studio agents and vevivo messenger">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/stack-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/stack-dark.svg">
-  <img src="assets/portfolio/dashboard/stack-dark.svg" width="820" alt="Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-light.svg?v=4d2f329feafb">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-dark.svg?v=d945dab2b97e">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-light.gif?v=114d9429ddcc">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stack-dark.gif?v=0c9f4013319d" width="820" alt="Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/stats-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/stats-dark.svg">
-  <img src="assets/portfolio/dashboard/stats-dark.svg" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=050eaa879750">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=1cd94e958ddf">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=746ed4c7e9d7">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=f50ba97820a6" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/languages-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/languages-dark.svg">
-  <img src="assets/portfolio/dashboard/languages-dark.svg" width="820" alt="Programming languages by code volume across public repositories">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-light.svg?v=b832f76425bc">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-dark.svg?v=3411a5408c2d">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-light.gif?v=744399406c4e">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/languages-dark.gif?v=18bedf02a67a" width="820" alt="Programming languages by code volume across public repositories">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/activity-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/activity-dark.svg">
-  <img src="assets/portfolio/dashboard/activity-dark.svg" width="820" alt="GitHub contribution activity across the last 26 weeks">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.svg?v=23f3d99c289d">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.svg?v=d381e82e35c6">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.gif?v=0e58f952310c">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=c269efd84479" width="820" alt="GitHub contribution activity across the last 26 weeks">
 </picture>
+
+Data snapshot 2026-12-29 11:13 UZT.
+
 <!-- dashboard-assets:end -->
 
 [GitHub contributions](https://github.com/popa-vevivo#js-contribution-activity-description) · [Dashboard updates](https://github.com/popa-vevivo/popa-vevivo/actions/workflows/update-profile-dashboard.yml)
