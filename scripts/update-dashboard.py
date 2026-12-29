@@ -20,7 +20,7 @@ from dashboard_animation import animated_gif
 
 API = "https://api.github.com"
 WIDTH = 820
-FEATURED_REPOSITORIES = {"Vevivo-Studio", "vevivo-studio-agents", "FinanceFlow"}
+FEATURED_REPOSITORIES = {"Vevivo-Studio", "vevivo-studio-agents", "FinanceFlow", "poop"}
 SOURCE_TYPES = {
     ".mjs": "JavaScript",
     ".js": "JavaScript",
@@ -200,6 +200,7 @@ def panel(theme, kind, title, body, height, description="", context=""):
 def focus_card(theme):
     rows = (
         ("Vevivo Studio Agents", "Testing intake and Telegram handoffs"),
+        ("Vevivo AI", "Building a multimodal Telegram assistant"),
         ("vevivo messenger", "Refining everyday messaging on mobile"),
     )
     body = []
@@ -217,12 +218,12 @@ def focus_card(theme):
             f'<polyline class="focus-signal" points="{points}" fill="none" '
             f'stroke="{color}" stroke-opacity=".35" stroke-width="2" stroke-linejoin="round"/>',
         ])
-    return panel(theme, "focus", "Current focus", body, 285,
-                 "Vevivo Studio Agents and mobile messaging for vevivo messenger.")
+    return panel(theme, "focus", "Current focus", body, 378,
+                 "Vevivo Studio Agents, Vevivo AI, and vevivo messenger.")
 
 
 def stack_card(theme):
-    tools = ("JavaScript", "Node.js", "Python", "Cloudflare Workers", "SQLite", "Telegram Bot API")
+    tools = ("JavaScript", "Node.js", "Python", "Cloudflare Workers", "Workers KV", "Telegram Bot API", "Groq", "Gemini · OpenRouter")
     body = []
     for index, name in enumerate(tools):
         x = 24 + (index % 2) * 392
@@ -235,7 +236,7 @@ def stack_card(theme):
             label(x + 43, y + 35, name, theme["ink"], 28, 700),
             '</g>',
         ])
-    return panel(theme, "stack", "Tech stack", body, 284, ", ".join(tools))
+    return panel(theme, "stack", "Tech stack", body, 346, ", ".join(tools))
 
 
 def stats_card(theme, profile, repos, calendar, updated):
@@ -277,7 +278,7 @@ def languages_card(theme, languages):
     if remainder:
         labels.append(("Other", remainder))
 
-    body = [label(24, 113, "Source volume in the three featured projects", theme["muted"], 26)]
+    body = [label(24, 113, "Source volume in featured projects", theme["muted"], 26)]
     for index, (name, count) in enumerate(labels):
         x = 24 + (index % 2) * 392
         y = 130 + (index // 2) * 77
