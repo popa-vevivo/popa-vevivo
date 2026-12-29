@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="262" viewBox="0 0 820 262" role="img" aria-labelledby="title desc">
+  <title id="title">Repository languages</title>
+  <desc id="desc">HTML: 44.6%, TeX: 32.5%, Python: 11.8%, JavaScript: 9.6%, Other: 1.5%</desc>
+  <style>
+  @media (prefers-reduced-motion: no-preference) {
+    .focus { animation: pulse 3s ease-in-out infinite; }
+    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
+    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
+    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
+  }
+  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
+  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
+</style>
+  <rect x="1" y="1" width="818" height="248" rx="20" fill="#1B132B" stroke="#684B96" stroke-width="1.5"/>
+  <g font-family="Arial, sans-serif">
+    <text x="26" y="40" fill="#FAF4FF" font-size="34" font-weight="700" text-anchor="start">Repository languages</text>
+    <text x="26" y="72" fill="#D6C2EF" font-size="25" font-weight="400" text-anchor="start">Code volume in public, non-fork repositories</text>
+<clipPath id="track"><rect x="26" y="90" width="768" height="24" rx="12"/></clipPath>
+<rect x="26" y="90" width="768" height="24" rx="12" fill="#33234E"/>
+<g clip-path="url(#track)"><g class="bar">
+<rect x="26" y="90" width="342.471" height="24" rx="0" fill="#C9A5FF"/>
+<rect x="368.471" y="90" width="249.608" height="24" rx="0" fill="#A585F4"/>
+<rect x="618.079" y="90" width="90.6178" height="24" rx="0" fill="#DDBFFF"/>
+<rect x="708.697" y="90" width="73.961" height="24" rx="0" fill="#9168DE"/>
+<rect x="782.658" y="90" width="11.3418" height="24" rx="0" fill="#C0AFE4"/>
+</g></g>
+<rect x="26" y="131" width="20" height="20" rx="5" fill="#C9A5FF"/>
+<text x="56" y="149" fill="#FAF4FF" font-size="27" font-weight="700" text-anchor="start">HTML  44.6%</text>
+<rect x="410" y="131" width="20" height="20" rx="5" fill="#A585F4"/>
+<text x="440" y="149" fill="#FAF4FF" font-size="27" font-weight="700" text-anchor="start">TeX  32.5%</text>
+<rect x="26" y="169" width="20" height="20" rx="5" fill="#DDBFFF"/>
+<text x="56" y="187" fill="#FAF4FF" font-size="27" font-weight="700" text-anchor="start">Python  11.8%</text>
+<rect x="410" y="169" width="20" height="20" rx="5" fill="#9168DE"/>
+<text x="440" y="187" fill="#FAF4FF" font-size="27" font-weight="700" text-anchor="start">JavaScript  9.6%</text>
+<rect x="26" y="207" width="20" height="20" rx="5" fill="#C0AFE4"/>
+<text x="56" y="225" fill="#FAF4FF" font-size="27" font-weight="700" text-anchor="start">Other  1.5%</text>
+  </g>
+</svg>

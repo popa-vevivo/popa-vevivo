@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub stats</title>
+  <desc id="desc">Repositories: 10; Stars earned: 0; Followers: 1; Contributions: 83; Stars are counted on non-fork repositories. Contributions cover the public profile&#x27;s past year.</desc>
+  <style>
+  @media (prefers-reduced-motion: no-preference) {
+    .focus { animation: pulse 3s ease-in-out infinite; }
+    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
+    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
+    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
+  }
+  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
+  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
+</style>
+  <rect x="1" y="1" width="818" height="206" rx="20" fill="#1B132B" stroke="#684B96" stroke-width="1.5"/>
+  <g font-family="Arial, sans-serif">
+    <text x="26" y="40" fill="#FAF4FF" font-size="34" font-weight="700" text-anchor="start">GitHub stats</text>
+    <g class="metric" style="--delay:0.00s">
+<rect x="26" y="60" width="184" height="99" rx="12" fill="#26183E"/>
+<text x="118" y="110" fill="#C9A5FF" font-size="48" font-weight="700" text-anchor="middle">10</text>
+<text x="118" y="143" fill="#FAF4FF" font-size="23" font-weight="700" text-anchor="middle">Repositories</text>
+</g>
+<g class="metric" style="--delay:0.12s">
+<rect x="221" y="60" width="184" height="99" rx="12" fill="#26183E"/>
+<text x="313" y="110" fill="#C9A5FF" font-size="48" font-weight="700" text-anchor="middle">0</text>
+<text x="313" y="143" fill="#FAF4FF" font-size="23" font-weight="700" text-anchor="middle">Stars earned</text>
+</g>
+<g class="metric" style="--delay:0.24s">
+<rect x="416" y="60" width="184" height="99" rx="12" fill="#26183E"/>
+<text x="508" y="110" fill="#C9A5FF" font-size="48" font-weight="700" text-anchor="middle">1</text>
+<text x="508" y="143" fill="#FAF4FF" font-size="23" font-weight="700" text-anchor="middle">Followers</text>
+</g>
+<g class="metric" style="--delay:0.36s">
+<rect x="611" y="60" width="184" height="99" rx="12" fill="#26183E"/>
+<text x="703" y="110" fill="#C9A5FF" font-size="48" font-weight="700" text-anchor="middle">83</text>
+<text x="703" y="143" fill="#FAF4FF" font-size="23" font-weight="700" text-anchor="middle">Contributions</text>
+</g>
+<text x="26" y="190" fill="#D6C2EF" font-size="23" font-weight="400" text-anchor="start">Public GitHub data · Updated 2026-12-29</text>
+  </g>
+</svg>

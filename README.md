@@ -10,7 +10,41 @@
 
 I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I define product workflows, write scenarios for AI assistants, and test how they work on the website and in Telegram.
 
-[Selected projects](#selected-projects) · [Walkthroughs](#project-walkthroughs) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact)
+[Dashboard](#developer-dashboard) · [Selected projects](#selected-projects) · [Walkthroughs](#project-walkthroughs) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact)
+
+## Developer Dashboard
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/focus-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/focus-dark.svg">
+  <img src="assets/portfolio/dashboard/focus-dark.svg" width="820" alt="Current focus: studio agents and vevivo messenger">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/stack-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/stack-dark.svg">
+  <img src="assets/portfolio/dashboard/stack-dark.svg" width="820" alt="Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/stats-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/stats-dark.svg">
+  <img src="assets/portfolio/dashboard/stats-dark.svg" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/languages-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/languages-dark.svg">
+  <img src="assets/portfolio/dashboard/languages-dark.svg" width="820" alt="Programming languages by code volume across public repositories">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/activity-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/activity-dark.svg">
+  <img src="assets/portfolio/dashboard/activity-dark.svg" width="820" alt="GitHub contribution activity across the last 26 weeks">
+</picture>
+
+[GitHub contributions](https://github.com/popa-vevivo#js-contribution-activity-description) · [Dashboard updates](https://github.com/popa-vevivo/popa-vevivo/actions/workflows/update-profile-dashboard.yml)
 
 ## Selected Projects
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="256" viewBox="0 0 820 256" role="img" aria-labelledby="title desc">
+  <title id="title">Tech stack</title>
+  <desc id="desc">JavaScript, Node.js, Python, Cloudflare Workers, SQLite, Telegram Bot API</desc>
+  <style>
+  @media (prefers-reduced-motion: no-preference) {
+    .focus { animation: pulse 3s ease-in-out infinite; }
+    .chip { animation: fade-in .65s ease both; animation-delay: var(--delay, 0s); }
+    .metric { animation: lift .85s ease both; animation-delay: var(--delay, 0s); }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: expand 1.05s ease-out both; }
+    .ping { animation: pulse 4.5s ease-in-out infinite; animation-delay: var(--delay, 0s); }
+  }
+  @keyframes fade-in { from { opacity: .45; } to { opacity: 1; } }
+  @keyframes lift { from { opacity: .7; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes expand { from { transform: scaleX(.1); } to { transform: scaleX(1); } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .57; } }
+</style>
+  <rect x="1" y="1" width="818" height="242" rx="20" fill="#1B132B" stroke="#684B96" stroke-width="1.5"/>
+  <g font-family="Arial, sans-serif">
+    <text x="26" y="40" fill="#FAF4FF" font-size="34" font-weight="700" text-anchor="start">Tech stack</text>
+    <g class="chip" style="--delay:0.000s">
+<rect x="26" y="61" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
+<rect x="38" y="81" width="10" height="10" rx="2" fill="#C9A5FF"/>
+<text x="60" y="96" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">JavaScript</text>
+</g>
+<g class="chip" style="--delay:0.075s">
+<rect x="416" y="61" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
+<rect x="428" y="81" width="10" height="10" rx="2" fill="#C9A5FF"/>
+<text x="450" y="96" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Node.js</text>
+</g>
+<g class="chip" style="--delay:0.150s">
+<rect x="26" y="120" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
+<rect x="38" y="140" width="10" height="10" rx="2" fill="#C9A5FF"/>
+<text x="60" y="155" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Python</text>
+</g>
+<g class="chip" style="--delay:0.225s">
+<rect x="416" y="120" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
+<rect x="428" y="140" width="10" height="10" rx="2" fill="#C9A5FF"/>
+<text x="450" y="155" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Cloudflare Workers</text>
+</g>
+<g class="chip" style="--delay:0.300s">
+<rect x="26" y="179" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
+<rect x="38" y="199" width="10" height="10" rx="2" fill="#C9A5FF"/>
+<text x="60" y="214" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">SQLite</text>
+</g>
+<g class="chip" style="--delay:0.375s">
+<rect x="416" y="179" width="378" height="50" rx="12" fill="#26183E" stroke="#684B96"/>
+<rect x="428" y="199" width="10" height="10" rx="2" fill="#C9A5FF"/>
+<text x="450" y="214" fill="#FAF4FF" font-size="29" font-weight="700" text-anchor="start">Telegram Bot API</text>
+</g>
+  </g>
+</svg>
