@@ -155,6 +155,18 @@ The demo records fictional transactions, reserves part of the balance for a lapt
 ## Additional Projects
 
 <h3>
+  <a href="https://arsenograf.pages.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/arsenograf-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/arsenograf-dark.svg">
+      <img src="assets/portfolio/arsenograf-dark.svg" width="820" alt="Arsenograf">
+    </picture>
+  </a>
+</h3>
+
+A Russian-language encyclopedia of arms history, with thematic articles, timelines, and source references.
+
+<h3>
   <a href="https://github.com/popa-vevivo/School-System">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/school-light.svg">

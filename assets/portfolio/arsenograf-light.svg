@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="90" viewBox="0 0 820 90" role="img" aria-labelledby="title">
+  <title id="title">Arsenograf</title>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EFE3FF"/>
+      <stop offset="1" stop-color="#FCF9FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="818" height="88" rx="18" fill="url(#surface)" stroke="#A486D0" stroke-width="1.6"/>
+  <rect x="20" y="15" width="60" height="60" rx="14" fill="#E7D6FA"/>
+  <g transform="translate(26 21)" fill="none" stroke="#6D43A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 13c-5-5-11-6-18-5v28c7-1 13 0 18 5 5-5 11-6 18-5V8c-7-1-13 0-18 5v28M11 16c3 0 6 1 8 2m-8 6c3 0 6 1 8 2m10-8c2-1 5-2 8-2m-8 10c2-1 5-2 8-2"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="108" y="59" fill="#2C174A" font-size="43" font-weight="700">Arsenograf</text>
+
+  </g>
+  <g transform="translate(755 45)">
+    <circle r="22" fill="#E7D6FA"/>
+    <path d="M-8 8 8-8m-13 0H8V5" fill="none" stroke="#6D43A8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
