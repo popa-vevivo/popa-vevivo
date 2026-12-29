@@ -10,7 +10,7 @@
 
 I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I define product workflows, write scenarios for AI assistants, and test how they work on the website and in Telegram.
 
-[Selected projects](#selected-projects) · [Walkthroughs](#project-walkthroughs) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact) · [Dashboard](#developer-dashboard)
+[Selected projects](#selected-projects) · [29-second demo](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-walkthrough.gif) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact) · [Dashboard](#developer-dashboard)
 
 ## Selected Projects
 
@@ -26,13 +26,16 @@ I study software engineering at the University of Science and Advanced Technolog
 
 The intake assistant turns a client conversation into a brief and an estimate. Clients can continue in Telegram. A separate tool filters duplicate project listings and drafts replies for review.
 
-[Watch the 29-second demo](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-demo.mp4) · [See a sample chat](#project-walkthroughs)
+[Open the demo at full size](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-walkthrough.gif) · [See a sample chat](#project-walkthroughs)
 
-<a href="https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-demo.mp4">
-  <img src="assets/demo/studio-agents-poster.jpg" width="600" alt="Watch the Vevivo Studio Agents screen demo">
+<a href="https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-walkthrough.gif">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/demo/studio-agents-poster.jpg">
+    <img src="assets/demo/studio-agents-walkthrough.gif" width="600" alt="Screen recording of the intake assistant, saved brief, and submitted client request">
+  </picture>
 </a>
 
-The screen demo uses the local preview with fictional data. It follows the conversation, the saved brief, and the client's submitted request.
+The screen demo uses the local preview with fictional data. It follows the conversation, the saved brief, and the client's submitted request. [MP4 file](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-demo.mp4)
 
 **My contribution**  
 I wrote intake scenarios and tested them from a second account. I found a loop on answers like “one month” and verified the updates to deadline handling and contact details on submitted briefs.
