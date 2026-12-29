@@ -8,7 +8,7 @@
 
 **Junior AI Developer · AI Agents & Web Integrations**
 
-I study software engineering at the University of Science and Advanced Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I define product workflows, write scenarios for AI assistants, and test how they work on the website and in Telegram.
+I study software engineering at the University of Science and Technology (USAT) in Tashkent, Uzbekistan. At Vevivo Studio, I define product workflows, write scenarios for AI assistants, and test how they work on the website and in Telegram.
 
 [Selected projects](#selected-projects) · [29-second demo](https://github.com/popa-vevivo/popa-vevivo/blob/main/assets/demo/studio-agents-walkthrough.gif) · [Live studio](https://vevivo.cc.cd/?lang=en) · [Contact](#contact) · [Dashboard](#developer-dashboard)
 
