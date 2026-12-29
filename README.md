@@ -14,6 +14,7 @@ I study software engineering at the University of Science and Advanced Technolog
 
 ## Developer Dashboard
 
+<!-- dashboard-assets:start -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/portfolio/dashboard/focus-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/focus-dark.svg">
@@ -43,6 +44,7 @@ I study software engineering at the University of Science and Advanced Technolog
   <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio/dashboard/activity-dark.svg">
   <img src="assets/portfolio/dashboard/activity-dark.svg" width="820" alt="GitHub contribution activity across the last 26 weeks">
 </picture>
+<!-- dashboard-assets:end -->
 
 [GitHub contributions](https://github.com/popa-vevivo#js-contribution-activity-description) · [Dashboard updates](https://github.com/popa-vevivo/popa-vevivo/actions/workflows/update-profile-dashboard.yml)
 

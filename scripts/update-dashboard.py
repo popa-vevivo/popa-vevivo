@@ -4,6 +4,7 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
+from hashlib import sha256
 from html import escape
 from html.parser import HTMLParser
 from itertools import groupby
@@ -14,6 +15,8 @@ import re
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
+
+from dashboard_animation import animated_gif
 
 API = "https://api.github.com"
 WIDTH = 820
@@ -89,6 +92,7 @@ def request(url, token=None):
     headers = {
         "User-Agent": "Vevivo-GitHub-Portfolio/1.0",
         "Accept-Language": "en",
+        "Cache-Control": "no-cache",
     }
     if url.startswith(API + "/"):
         headers["Accept"] = "application/vnd.github+json"
@@ -266,6 +270,49 @@ def activity_card(theme, calendar, updated):
                  f"Twenty-six weeks ending {end:%Y-%m-%d}. {active_days} active days and a best streak of {longest} days.")
 
 
+DASHBOARD_IMAGES = (
+    ("focus", "Current focus: studio agents and vevivo messenger"),
+    ("stack", "Tech stack: JavaScript, Node.js, Python, Cloudflare Workers, SQLite, and Telegram Bot API"),
+    ("stats", "Public GitHub statistics for repositories, stars, followers, and contributions"),
+    ("languages", "Programming languages by code volume across public repositories"),
+    ("activity", "GitHub contribution activity across the last 26 weeks"),
+)
+ASSET_START = "<!-- dashboard-assets:start -->"
+ASSET_END = "<!-- dashboard-assets:end -->"
+
+
+def update_profile_markup(readme, owner, assets, updated):
+    profile = readme.read_text(encoding="utf-8")
+    front, separator, rest = profile.partition(ASSET_START)
+    old_block, end, back = rest.partition(ASSET_END)
+    if not separator or not end:
+        raise ValueError("README dashboard markers are missing")
+
+    def asset_url(name):
+        version = sha256(assets[name]).hexdigest()[:12]
+        return (f"https://raw.githubusercontent.com/{owner}/{owner}/main/"
+                f"assets/portfolio/dashboard/{name}?v={version}")
+
+    pictures = []
+    for name, alternative in DASHBOARD_IMAGES:
+        pictures.append(f"""<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="{asset_url(f'{name}-light.svg')}">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{asset_url(f'{name}-dark.svg')}">
+  <source media="(prefers-color-scheme: light)" srcset="{asset_url(f'{name}-light.gif')}">
+  <img src="{asset_url(f'{name}-dark.gif')}" width="820" alt="{escape(alternative)}">
+</picture>""")
+
+    artwork = "\n\n".join(pictures)
+    old_artwork = re.sub(r"(?m)^Data snapshot .+\n?", "", old_block).strip()
+    if old_artwork == artwork:
+        return
+    snapshot = f"Data snapshot {updated:%Y-%m-%d %H:%M} UZT."
+    readme.write_text(
+        f"{front}{ASSET_START}\n\n{artwork}\n\n{snapshot}\n\n{ASSET_END}{back}",
+        encoding="utf-8",
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--login", required=True, help="Public GitHub username")
@@ -273,9 +320,11 @@ def main():
     if not re.fullmatch(r"[A-Za-z0-9-]{1,39}", args.login):
         parser.error("invalid GitHub username")
 
-    updated = datetime.now(ZoneInfo("Asia/Tashkent")).date()
+    checked_at = datetime.now(ZoneInfo("Asia/Tashkent"))
+    updated = checked_at.date()
     profile, repos, languages, calendar = fetch_profile(args.login)
-    destination = Path(__file__).resolve().parent.parent / "assets" / "portfolio" / "dashboard"
+    root = Path(__file__).resolve().parent.parent
+    destination = root / "assets" / "portfolio" / "dashboard"
     cards = {}
     for name, theme in THEMES.items():
         cards.update({
@@ -285,10 +334,21 @@ def main():
             f"languages-{name}.svg": languages_card(theme, languages),
             f"activity-{name}.svg": activity_card(theme, calendar, updated),
         })
-    destination.mkdir(parents=True, exist_ok=True)
+    assets = {}
     for filename, svg in cards.items():
-        (destination / filename).write_text(svg, encoding="utf-8")
-    print(f"Rendered {len(cards)} cards from {len(repos)} public non-fork repositories and {len(calendar)} calendar days")
+        stem = Path(filename).stem
+        card, theme = stem.rsplit("-", 1)
+        assets[filename] = svg.encode("utf-8")
+        assets[f"{stem}.gif"] = animated_gif(svg, card, THEMES[theme]["accent"])
+
+    destination.mkdir(parents=True, exist_ok=True)
+    for name, image in assets.items():
+        (destination / name).write_bytes(image)
+    update_profile_markup(root / "README.md", args.login, assets, checked_at)
+    print(
+        f"Rendered {len(assets)} dashboard assets from {len(repos)} public "
+        f"non-fork repositories and {len(calendar)} calendar days"
+    )
 
 
 if __name__ == "__main__":
