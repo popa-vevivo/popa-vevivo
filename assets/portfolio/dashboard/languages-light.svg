@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="299" viewBox="0 0 820 299" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="453" viewBox="0 0 820 453" role="img" aria-labelledby="title desc">
   <title id="title">Featured languages</title>
-  <desc id="desc">JavaScript: 57.8%, Python: 23.7%, HTML: 10.4%, CSS: 8.1%</desc>
+  <desc id="desc">HTML: 50.3%, TeX: 24.5%, JavaScript: 14.1%, Python: 9.4%, CSS: 0.8%, Jupyter Notebook: 0.8%, Inno Setup: 0.1%, Batchfile: 0.0%</desc>
   <defs>
     <linearGradient id="panel" x2="100%" y2="100%">
       <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
@@ -12,11 +12,11 @@
       <stop stop-color="#C49DE6" stop-opacity=".16"/>
       <stop offset="1" stop-color="#C49DE6" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="289" rx="23"/></clipPath>
+    <clipPath id="panel-clip"><rect x="1" y="1" width="818" height="443" rx="23"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="818" height="289" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="818" height="443" rx="23" fill="url(#panel)" stroke="url(#edge)" stroke-width="1.5"/>
   <g clip-path="url(#panel-clip)">
-    <rect x="1" y="1" width="818" height="289" rx="0" fill="url(#halo)"/>
+    <rect x="1" y="1" width="818" height="443" rx="0" fill="url(#halo)"/>
     <path d="M642 1v76M674 1v76M706 1v76M738 1v76M770 1v76M802 1v76M620 23h199M620 55h199"
           fill="none" stroke="#AF85CF" stroke-opacity=".13"/>
   </g>
@@ -28,26 +28,46 @@
     <text x="81" y="54" fill="#281537" font-size="35" font-weight="700" text-anchor="start">Featured languages</text>
     
     <path d="M24 78H796" stroke="#D5BFEA"/>
-    <text x="24" y="113" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Source volume in featured projects</text>
+    <text x="24" y="113" fill="#624879" font-size="26" font-weight="400" text-anchor="start">All GitHub-detected languages in featured projects</text>
 <rect x="24" y="130" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
-<text x="39" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">JavaScript</text>
-<text x="389" y="161" fill="#763AAE" font-size="26" font-weight="700" text-anchor="end">57.8%</text>
+<text x="39" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">HTML</text>
+<text x="389" y="161" fill="#763AAE" font-size="26" font-weight="700" text-anchor="end">50.3%</text>
 <rect x="39" y="174" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="39" y="174" width="202.466" height="9" rx="4.5" fill="#763AAE" class="language-fill"/>
+<rect x="39" y="174" width="175.944" height="9" rx="4.5" fill="#763AAE" class="language-fill"/>
 <rect x="416" y="130" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
-<text x="431" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Python</text>
-<text x="781" y="161" fill="#5D4BA9" font-size="26" font-weight="700" text-anchor="end">23.7%</text>
+<text x="431" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">TeX</text>
+<text x="781" y="161" fill="#5D4BA9" font-size="26" font-weight="700" text-anchor="end">24.5%</text>
 <rect x="431" y="174" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="431" y="174" width="82.7918" height="9" rx="4.5" fill="#5D4BA9" class="language-fill"/>
+<rect x="431" y="174" width="85.7495" height="9" rx="4.5" fill="#5D4BA9" class="language-fill"/>
 <rect x="24" y="207" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
-<text x="39" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">HTML</text>
-<text x="389" y="238" fill="#8E3E82" font-size="26" font-weight="700" text-anchor="end">10.4%</text>
+<text x="39" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">JavaScript</text>
+<text x="389" y="238" fill="#8E3E82" font-size="26" font-weight="700" text-anchor="end">14.1%</text>
 <rect x="39" y="251" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="39" y="251" width="36.3239" height="9" rx="4.5" fill="#8E3E82" class="language-fill"/>
+<rect x="39" y="251" width="49.4769" height="9" rx="4.5" fill="#8E3E82" class="language-fill"/>
 <rect x="416" y="207" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
-<text x="431" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">CSS</text>
-<text x="781" y="238" fill="#754E9E" font-size="26" font-weight="700" text-anchor="end">8.1%</text>
+<text x="431" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Python</text>
+<text x="781" y="238" fill="#754E9E" font-size="26" font-weight="700" text-anchor="end">9.4%</text>
 <rect x="431" y="251" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="431" y="251" width="28.4185" height="9" rx="4.5" fill="#754E9E" class="language-fill"/>
+<rect x="431" y="251" width="32.984" height="9" rx="4.5" fill="#754E9E" class="language-fill"/>
+<rect x="24" y="284" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="39" y="315" fill="#281537" font-size="27" font-weight="700" text-anchor="start">CSS</text>
+<text x="389" y="315" fill="#72458D" font-size="26" font-weight="700" text-anchor="end">0.8%</text>
+<rect x="39" y="328" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="39" y="328" width="2.88174" height="9" rx="4.5" fill="#72458D" class="language-fill"/>
+<rect x="416" y="284" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="431" y="315" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Jupyter Notebook</text>
+<text x="781" y="315" fill="#763AAE" font-size="26" font-weight="700" text-anchor="end">0.8%</text>
+<rect x="431" y="328" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="431" y="328" width="2.65488" height="9" rx="4.5" fill="#763AAE" class="language-fill"/>
+<rect x="24" y="361" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="39" y="392" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Inno Setup</text>
+<text x="389" y="392" fill="#5D4BA9" font-size="26" font-weight="700" text-anchor="end">0.1%</text>
+<rect x="39" y="405" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="39" y="405" width="0.239463" height="9" rx="4.5" fill="#5D4BA9" class="language-fill"/>
+<rect x="416" y="361" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
+<text x="431" y="392" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Batchfile</text>
+<text x="781" y="392" fill="#8E3E82" font-size="26" font-weight="700" text-anchor="end">0.0%</text>
+<rect x="431" y="405" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
+<rect x="431" y="405" width="0.0694912" height="9" rx="4.5" fill="#8E3E82" class="language-fill"/>
   </g>
 </svg>
