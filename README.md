@@ -104,10 +104,10 @@ Python · CustomTkinter · SQLite · Matplotlib · openpyxl
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=6cb0bd0689d4">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=3e8ab431851d">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=3a653011211b">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=e6061b18a902" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=584b91f555de">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=41e7969c305e">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=e5d96467df0a">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=53303e41471c" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
 </picture>
 
 <picture>
@@ -118,13 +118,13 @@ Python · CustomTkinter · SQLite · Matplotlib · openpyxl
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.svg?v=0223aecd109e">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.svg?v=8ee9818f5dde">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.gif?v=fa8c95a418d0">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=c2e813a82aa7" width="820" alt="GitHub contribution activity across the last 26 weeks">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.svg?v=3169a873355f">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.svg?v=4c2026b877bf">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-light.gif?v=af3c4a1afbec">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=8c7a407ee18f" width="820" alt="GitHub contribution activity across the last 26 weeks">
 </picture>
 
-Data snapshot 2026-12-30 03:42 UZT.
+Data snapshot 2026-12-30 06:31 UZT.
 
 <!-- dashboard-assets:end -->
 
