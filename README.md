@@ -104,10 +104,10 @@ Python · CustomTkinter · SQLite · Matplotlib · openpyxl
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=d3f1993d1dac">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=014d4f425d33">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=681aadd4466b">
-  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=649a848dbc85" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.svg?v=dd2441a1d4a4">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.svg?v=09498c200599">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-light.gif?v=8a2d0ec3c638">
+  <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/stats-dark.gif?v=9f02818d8d01" width="820" alt="Public GitHub statistics for repositories, stars, followers, and contributions">
 </picture>
 
 <picture>
@@ -124,7 +124,7 @@ Python · CustomTkinter · SQLite · Matplotlib · openpyxl
   <img src="https://raw.githubusercontent.com/popa-vevivo/popa-vevivo/main/assets/portfolio/dashboard/activity-dark.gif?v=8c7a407ee18f" width="820" alt="GitHub contribution activity across the last 26 weeks">
 </picture>
 
-Data snapshot 2026-12-30 23:27 UZT.
+Data snapshot 2026-12-31 01:31 UZT.
 
 <!-- dashboard-assets:end -->
 
