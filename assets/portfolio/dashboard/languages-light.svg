@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="299" viewBox="0 0 820 299" role="img" aria-labelledby="title desc">
   <title id="title">Featured languages</title>
-  <desc id="desc">JavaScript: 57.9%, Python: 23.4%, HTML: 10.8%, CSS: 8.0%</desc>
+  <desc id="desc">JavaScript: 57.7%, Python: 23.2%, HTML: 11.2%, CSS: 8.0%</desc>
   <defs>
     <linearGradient id="panel" x2="100%" y2="100%">
       <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
@@ -31,23 +31,23 @@
     <text x="24" y="113" fill="#624879" font-size="26" font-weight="400" text-anchor="start">Source volume in featured projects</text>
 <rect x="24" y="130" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
 <text x="39" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">JavaScript</text>
-<text x="389" y="161" fill="#763AAE" font-size="26" font-weight="700" text-anchor="end">57.9%</text>
+<text x="389" y="161" fill="#763AAE" font-size="26" font-weight="700" text-anchor="end">57.7%</text>
 <rect x="39" y="174" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="39" y="174" width="202.52" height="9" rx="4.5" fill="#763AAE" class="language-fill"/>
+<rect x="39" y="174" width="202.022" height="9" rx="4.5" fill="#763AAE" class="language-fill"/>
 <rect x="416" y="130" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
 <text x="431" y="161" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Python</text>
-<text x="781" y="161" fill="#5D4BA9" font-size="26" font-weight="700" text-anchor="end">23.4%</text>
+<text x="781" y="161" fill="#5D4BA9" font-size="26" font-weight="700" text-anchor="end">23.2%</text>
 <rect x="431" y="174" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="431" y="174" width="81.7464" height="9" rx="4.5" fill="#5D4BA9" class="language-fill"/>
+<rect x="431" y="174" width="81.0765" height="9" rx="4.5" fill="#5D4BA9" class="language-fill"/>
 <rect x="24" y="207" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
 <text x="39" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">HTML</text>
-<text x="389" y="238" fill="#8E3E82" font-size="26" font-weight="700" text-anchor="end">10.8%</text>
+<text x="389" y="238" fill="#8E3E82" font-size="26" font-weight="700" text-anchor="end">11.2%</text>
 <rect x="39" y="251" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="39" y="251" width="37.6742" height="9" rx="4.5" fill="#8E3E82" class="language-fill"/>
+<rect x="39" y="251" width="39.0718" height="9" rx="4.5" fill="#8E3E82" class="language-fill"/>
 <rect x="416" y="207" width="380" height="66" rx="13" fill="#FAF3FF" stroke="#D5BFEA"/>
 <text x="431" y="238" fill="#281537" font-size="27" font-weight="700" text-anchor="start">CSS</text>
 <text x="781" y="238" fill="#754E9E" font-size="26" font-weight="700" text-anchor="end">8.0%</text>
 <rect x="431" y="251" width="350" height="9" rx="4.5" fill="#ECDDF7"/>
-<rect x="431" y="251" width="28.0597" height="9" rx="4.5" fill="#754E9E" class="language-fill"/>
+<rect x="431" y="251" width="27.8298" height="9" rx="4.5" fill="#754E9E" class="language-fill"/>
   </g>
 </svg>
