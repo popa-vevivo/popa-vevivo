@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="349" viewBox="0 0 820 349" role="img" aria-labelledby="title desc">
   <title id="title">Contribution activity</title>
-  <desc id="desc">Twenty-six weeks ending 2026-12-30. 12 active days and a best streak of 5 days.</desc>
+  <desc id="desc">Twenty-six weeks ending 2026-12-31. 13 active days and a best streak of 6 days.</desc>
   <defs>
     <linearGradient id="panel" x2="100%" y2="100%">
       <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
@@ -103,7 +103,7 @@
 <rect x="292.3" y="167" width="24" height="18" rx="4" fill="#CAB0E7" class="activity-cell" data-column="9"/>
 <rect x="292.3" y="190" width="24" height="18" rx="4" fill="#E4D5F1"/>
 <rect x="292.3" y="213" width="24" height="18" rx="4" fill="#E4D5F1"/>
-<rect x="292.3" y="236" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="9"/>
+<rect x="292.3" y="236" width="24" height="18" rx="4" fill="#AB81D4" class="activity-cell" data-column="9"/>
 <rect x="292.3" y="259" width="24" height="18" rx="4" fill="#E4D5F1"/>
 <rect x="322" y="121" width="24" height="18" rx="4" fill="#E4D5F1"/>
 <rect x="322" y="144" width="24" height="18" rx="4" fill="#E4D5F1"/>
@@ -209,17 +209,17 @@
 <rect x="737.8" y="190" width="24" height="18" rx="4" fill="#E4D5F1"/>
 <rect x="737.8" y="213" width="24" height="18" rx="4" fill="#E4D5F1"/>
 <rect x="737.8" y="236" width="24" height="18" rx="4" fill="#CAB0E7" class="activity-cell" data-column="24"/>
-<rect x="737.8" y="259" width="24" height="18" rx="4" fill="#66369A" class="activity-cell" data-column="24"/>
+<rect x="737.8" y="259" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="24"/>
 <rect x="767.5" y="121" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="25"/>
 <rect x="767.5" y="144" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="25"/>
 <rect x="767.5" y="167" width="24" height="18" rx="4" fill="#66369A" class="activity-cell" data-column="25"/>
-<rect x="767.5" y="190" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
+<rect x="767.5" y="190" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="25"/>
 <rect x="767.5" y="213" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
 <rect x="767.5" y="236" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
 <rect x="767.5" y="259" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
-<text x="24" y="321" fill="#281537" font-size="28" font-weight="700" text-anchor="start">12 active days</text>
+<text x="24" y="321" fill="#281537" font-size="28" font-weight="700" text-anchor="start">13 active days</text>
 <path d="M280 302v23" stroke="#AF85CF"/>
-<text x="303" y="321" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Best streak: 5 days</text>
+<text x="303" y="321" fill="#281537" font-size="27" font-weight="700" text-anchor="start">Best streak: 6 days</text>
 <text x="671" y="320" fill="#624879" font-size="20" font-weight="400" text-anchor="start">Less</text>
 <text x="785" y="320" fill="#624879" font-size="20" font-weight="400" text-anchor="end">More</text>
 <rect x="671" y="289" width="18" height="13" rx="3" fill="#E4D5F1"/>
