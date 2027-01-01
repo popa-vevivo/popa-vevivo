@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="299" viewBox="0 0 820 299" role="img" aria-labelledby="title desc">
   <title id="title">GitHub stats</title>
-  <desc id="desc">Repositories: 10; Stars earned: 0; Followers: 9; Contributions: 184; Stars are counted on non-fork repositories. Contributions cover the public profile&#x27;s past year.</desc>
+  <desc id="desc">Repositories: 10; Stars earned: 0; Followers: 11; Contributions: 184; Stars are counted on non-fork repositories. Contributions cover the public profile&#x27;s past year.</desc>
   <defs>
     <linearGradient id="panel" x2="100%" y2="100%">
       <stop stop-color="#170F25"/><stop offset="1" stop-color="#201230"/>
@@ -47,7 +47,7 @@
 <rect x="37" y="193" width="3" height="34" rx="1.5" fill="#F2BDE6"/>
 <text x="51" y="220" fill="#FCF5FF" font-size="27" font-weight="700" text-anchor="start">Followers</text>
 <g class="metric-value">
-<text x="384" y="224" fill="#F2BDE6" font-size="39" font-weight="700" text-anchor="end">9</text>
+<text x="384" y="224" fill="#F2BDE6" font-size="39" font-weight="700" text-anchor="end">11</text>
 </g></g>
 <g class="metric">
 <rect x="416" y="175" width="380" height="70" rx="13" fill="#2A1D3D" stroke="#49345D"/>
