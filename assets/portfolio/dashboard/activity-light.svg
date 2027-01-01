@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="349" viewBox="0 0 820 349" role="img" aria-labelledby="title desc">
   <title id="title">Contribution activity</title>
-  <desc id="desc">Twenty-six weeks ending 2026-12-31. 13 active days and a best streak of 6 days.</desc>
+  <desc id="desc">Twenty-six weeks ending 2027-01-01. 13 active days and a best streak of 6 days.</desc>
   <defs>
     <linearGradient id="panel" x2="100%" y2="100%">
       <stop stop-color="#FCF8FF"/><stop offset="1" stop-color="#F2E9FC"/>
@@ -214,7 +214,7 @@
 <rect x="767.5" y="144" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="25"/>
 <rect x="767.5" y="167" width="24" height="18" rx="4" fill="#66369A" class="activity-cell" data-column="25"/>
 <rect x="767.5" y="190" width="24" height="18" rx="4" fill="#8557B5" class="activity-cell" data-column="25"/>
-<rect x="767.5" y="213" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
+<rect x="767.5" y="213" width="24" height="18" rx="4" fill="#E4D5F1"/>
 <rect x="767.5" y="236" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
 <rect x="767.5" y="259" width="24" height="18" rx="4" fill="#E4D5F1" opacity=".40"/>
 <text x="24" y="321" fill="#281537" font-size="28" font-weight="700" text-anchor="start">13 active days</text>
